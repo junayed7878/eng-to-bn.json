@@ -28214,6 +28214,8480 @@
 
 12////
 
+    "id": 854,
+    "word": {
+      "en": "Speaks",
+      "bn": "কথা বলে"
+    },
+    "parts_of_speech": ["verb']
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Third-person singular present tense of speak; say something in order to convey information, an opinion, or a feeling."
+      },
+      {
+        "lang": "bn",
+        "text": "'speak' বা কথা বলার তৃতীয় পুরুষ একবচন বর্তমান কাল; তথ্য, মতামত বা অনুভূতি প্রকাশের জন্য কিছু বলা।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "She speaks three languages fluently."
+      },
+      {
+        "lang": "bn",
+        "text": "সে অনর্গল তিনটি ভাষায় কথা বলে।"
+      }
+    ],
+    "synonyms": {
+      "en": ["talks", "says", "utters"],
+      "bn": ["বলে", "উচ্চারণ করে"]
+    },
+    "antonyms": {
+      "en": ["listens"],
+      "bn": ["শোনে"]
+    }
+  },
+
+{
+    "id": 855,
+    "word": {
+      "en": "Enormous",
+      "bn": "বিশাল"
+    },
+    "parts_of_speech": ["adjective"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Very large in size, quantity, or extent."
+      },
+      {
+        "lang": "bn",
+        "text": "আকার, পরিমাণ বা ব্যাপ্তিতে খুব বড়।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He has an enormous amount of work to do."
+      },
+      {
+        "lang": "bn",
+        "text": "তার করার জন্য বিশাল পরিমাণ কাজ আছে।"
+      }
+    ],
+    "synonyms": {
+      "en": ["huge", "massive", "vast", "immense"],
+      "bn": ["প্রকাণ্ড", "বিরাট", "অতিকায়"]
+    },
+    "antonyms": {
+      "en": ["tiny", "small", "minute"],
+      "bn": ["ক্ষুদ্র", "ছোট", "সামান্য"]
+    }
+  },
+  {
+    "id": 856,
+    "word": {
+      "en": "Pause",
+      "bn": "বিরতি"
+    },
+    "parts_of_speech": ["noun", "verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A temporary stop in action or speech."
+      },
+      {
+        "lang": "bn",
+        "text": "কাজ বা কথায় একটি অস্থায়ী থামা।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "There was a long pause in the conversation."
+      },
+      {
+        "lang": "bn",
+        "text": "কথোপকথনে একটি দীর্ঘ বিরতি ছিল।"
+      }
+    ],
+    "synonyms": {
+      "en": ["stop", "halt", "interruption", "break"],
+      "bn": ["থামা", "বিরাম", "বাধাদান"]
+    },
+    "antonyms": {
+      "en": ["continuation", "proceeding"],
+      "bn": ["অবিরতি", "চালিয়ে যাওয়া"]
+    }
+  },
+  {
+    "id": 857,
+    "word": {
+      "en": "Business",
+      "bn": "ব্যবসা"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A person's regular occupation, profession, or trade."
+      },
+      {
+        "lang": "bn",
+        "text": "একজন ব্যক্তির নিয়মিত পেশা, বৃত্তি বা বাণিজ্য।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He runs a small business."
+      },
+      {
+        "lang": "bn",
+        "text": "তিনি একটি ছোট ব্যবসা চালান।"
+      }
+    ],
+    "synonyms": {
+      "en": ["commerce", "trade", "company", "firm"],
+      "bn": ["বাণিজ্য", "কারবার", "প্রতিষ্ঠান"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 858,
+    "word": {
+      "en": "Key",
+      "bn": "চাবি"
+    },
+    "parts_of_speech": ["noun", "adjective"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A small piece of shaped metal with incisions cut to fit the wards of a particular lock, which is inserted into a lock and turned to open or close it."
+      },
+      {
+        "lang": "bn",
+        "text": "একটি বিশেষ তালার ওয়ার্ডের সাথে মানানসই করে কাটা একটি ছোট আকারের ধাতব টুকরা, যা একটি তালায় প্রবেশ করানো হয় এবং এটি খুলতে বা বন্ধ করতে ঘোরানো হয়।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "I can't find my car keys."
+      },
+      {
+        "lang": "bn",
+        "text": "আমি আমার গাড়ির চাবি খুঁজে পাচ্ছি না।"
+      }
+    ],
+    "synonyms": {
+      "en": ["solution", "answer", "crucial", "essential"],
+      "bn": ["সমাধান", "গুরুত্বপূর্ণ", "অপরিহার্য"]
+    },
+    "antonyms": {
+      "en": ["non-essential"],
+      "bn": ["অপ্রয়োজনীয়"]
+    }
+  },
+  {
+    "id": 859,
+    "word": {
+      "en": "Preserved",
+      "bn": "সংরক্ষিত"
+    },
+    "parts_of_speech": ["verb", "adjective"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Maintained (something) in its original or existing state."
+      },
+      {
+        "lang": "bn",
+        "text": "(কোনো কিছু) তার মূল বা বিদ্যমান অবস্থায় বজায় রাখা।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The ancient traditions have been preserved."
+      },
+      {
+        "lang": "bn",
+        "text": "প্রাচীন ঐতিহ্যগুলো সংরক্ষিত হয়েছে।"
+      }
+    ],
+    "synonyms": {
+      "en": ["conserved", "protected", "maintained", "saved"],
+      "bn": ["রক্ষিত", "বজায় রাখা"]
+    },
+    "antonyms": {
+      "en": ["destroyed", "neglected"],
+      "bn": ["ধ্বংসপ্রাপ্ত", "অবহেলিত"]
+    }
+  },
+  {
+    "id": 860,
+    "word": {
+      "en": "Mortal",
+      "bn": "নশ্বর"
+    },
+    "parts_of_speech": ["adjective", "noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "(Of a living human being, often in contrast to a divine being) subject to death."
+      },
+      {
+        "lang": "bn",
+        "text": "(একজন জীবন্ত মানুষ, প্রায়শই একটি ঐশ্বরিক সত্তার বিপরীতে) মৃত্যুর অধীন।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "All men are mortal."
+      },
+      {
+        "lang": "bn",
+        "text": "সব মানুষই নশ্বর।"
+      }
+    ],
+    "synonyms": {
+      "en": ["human", "perishable", "temporary", "fatal"],
+      "bn": ["মানুষ", "ক্ষণস্থায়ী", "মারাত্মক"]
+    },
+    "antonyms": {
+      "en": ["immortal", "divine", "eternal"],
+      "bn": ["অমর", "ঐশ্বরিক", "চিরন্তন"]
+    }
+  },
+  {
+    "id": 861,
+    "word": {
+      "en": "Merry",
+      "bn": "আনন্দময়"
+    },
+    "parts_of_speech": ["adjective"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Cheerful and lively."
+      },
+      {
+        "lang": "bn",
+        "text": "প্রফুল্ল এবং জীবন্ত।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "We wish you a Merry Christmas."
+      },
+      {
+        "lang": "bn",
+        "text": "আমরা আপনাকে একটি আনন্দময় বড়দিনের শুভেচ্ছা জানাই।"
+      }
+    ],
+    "synonyms": {
+      "en": ["happy", "cheerful", "jolly", "joyful"],
+      "bn": ["খুশি", "প্রফুল্ল", "উল্লাসিত"]
+    },
+    "antonyms": {
+      "en": ["miserable", "sad", "gloomy"],
+      "bn": ["দুঃখী", "বিষণ্ণ"]
+    }
+  },
+  {
+    "id": 862,
+    "word": {
+      "en": "Right",
+      "bn": "সঠিক"
+    },
+    "parts_of_speech": ["adjective", "adverb", "noun", "verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Morally good, justified, or acceptable."
+      },
+      {
+        "lang": "bn",
+        "text": "নৈতিকভাবে ভালো, ন্যায্য বা গ্রহণযোগ্য।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "You made the right decision."
+      },
+      {
+        "lang": "bn",
+        "text": "আপনি সঠিক সিদ্ধান্ত নিয়েছেন।"
+      }
+    ],
+    "synonyms": {
+      "en": ["correct", "true", "accurate", "proper"],
+      "bn": ["ঠিক", "সত্য", "নির্ভুল", "অধিকার"]
+    },
+    "antonyms": {
+      "en": ["wrong", "incorrect", "left"],
+      "bn": ["ভুল", "বেঠিক", "বাম"]
+    }
+  },
+  {
+    "id": 863,
+    "word": {
+      "en": "Atmosphere",
+      "bn": "বায়ুমণ্ডল"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "The envelope of gases surrounding the earth or another planet."
+      },
+      {
+        "lang": "bn",
+        "text": "পৃথিবী বা অন্য কোনো গ্রহকে ঘিরে থাকা গ্যাসের আবরণ।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The atmosphere of the restaurant was very relaxed."
+      },
+      {
+        "lang": "bn",
+        "text": "রেস্তোরাঁর পরিবেশ খুব স্বচ্ছন্দ ছিল।"
+      }
+    ],
+    "synonyms": {
+      "en": ["air", "sky", "ambience", "mood"],
+      "bn": ["বাতাস", "আকাশ", "পরিবেশ", "মেজাজ"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 864,
+    "word": {
+      "en": "Warranties",
+      "bn": "ওয়ারেন্টি"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A written guarantee, issued to the purchaser of an article by its manufacturer, promising to repair or replace it if necessary within a specified period of time."
+      },
+      {
+        "lang": "bn",
+        "text": "একটি লিখিত গ্যারান্টি, যা একটি পণ্যের প্রস্তুতকারক দ্বারা ক্রেতাকে দেওয়া হয়, একটি নির্দিষ্ট সময়ের মধ্যে প্রয়োজনে এটি মেরামত বা প্রতিস্থাপন করার প্রতিশ্রুতি দেয়।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The product comes with a one-year warranty."
+      },
+      {
+        "lang": "bn",
+        "text": "পণ্যটি এক বছরের ওয়ারেন্টি সহ আসে।"
+      }
+    ],
+    "synonyms": {
+      "en": ["guarantees", "assurances"],
+      "bn": ["গ্যারান্টি", "আশ্বাস"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 865,
+    "word": {
+      "en": "Electronically",
+      "bn": "ইলেকট্রনিকভাবে"
+    },
+    "parts_of_speech": ["adverb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "By means of an electronic device."
+      },
+      {
+        "lang": "bn",
+        "text": "একটি ইলেকট্রনিক যন্ত্রের মাধ্যমে।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The data is stored electronically."
+      },
+      {
+        "lang": "bn",
+        "text": "ডেটা ইলেকট্রনিকভাবে সংরক্ষণ করা হয়।"
+      }
+    ],
+    "synonyms": {
+      "en": ["digitally", "online"],
+      "bn": ["ডিজিটালি", "অনলাইনে"]
+    },
+    "antonyms": {
+      "en": ["manually"],
+      "bn": ["হাতে"]
+    }
+  },
+  {
+    "id": 866,
+    "word": {
+      "en": "Damages",
+      "bn": "ক্ষতি"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A sum of money claimed or awarded in compensation for a loss or an injury."
+      },
+      {
+        "lang": "bn",
+        "text": "একটি ক্ষতি বা আঘাতের জন্য ক্ষতিপূরণ হিসাবে দাবি করা বা পুরস্কৃত করা অর্থের পরিমাণ।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He was ordered to pay damages to the victim."
+      },
+      {
+        "lang": "bn",
+        "text": "তাকে ভুক্তভোগীকে ক্ষতিপূরণ দেওয়ার আদেশ দেওয়া হয়েছিল।"
+      }
+    ],
+    "synonyms": {
+      "en": ["compensation", "recompense", "reparations"],
+      "bn": ["ক্ষতিপূরণ"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 867,
+    "word": {
+      "en": "Oil",
+      "bn": "তেল"
+    },
+    "parts_of_speech": ["noun", "verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A viscous liquid derived from petroleum, especially for use as a fuel or lubricant."
+      },
+      {
+        "lang": "bn",
+        "text": "পেট্রোলিয়াম থেকে প্রাপ্ত একটি আঠালো তরল, বিশেষ করে জ্বালানী বা লুব্রিকেন্ট হিসাবে ব্যবহারের জন্য।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "We need to change the oil in the car."
+      },
+      {
+        "lang": "bn",
+        "text": "আমাদের গাড়ির তেল পরিবর্তন করতে হবে।"
+      }
+    ],
+    "synonyms": {
+      "en": ["petroleum", "crude", "grease"],
+      "bn": ["পেট্রোলিয়াম", "গ্রীস"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 868,
+    "word": {
+      "en": "Cries",
+      "bn": "কান্না"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Loud, inarticulate sounds expressing pain, grief, or other strong emotion."
+      },
+      {
+        "lang": "bn",
+        "text": "ব্যথা, দুঃখ বা অন্য কোনো তীব্র আবেগ প্রকাশকারী উচ্চ, অস্পষ্ট শব্দ।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "I heard the cries of a baby."
+      },
+      {
+        "lang": "bn",
+        "text": "আমি একটি শিশুর কান্না শুনতে পেলাম।"
+      }
+    ],
+    "synonyms": {
+      "en": ["shouts", "yells", "screams", "weeping"],
+      "bn": ["চিৎকার", "আর্তনাদ", "ক্রন্দন"]
+    },
+    "antonyms": {
+      "en": ["whispers", "laughter"],
+      "bn": ["ফিসফিস", "হাসি"]
+    }
+  },
+  {
+    "id": 869,
+    "word": {
+      "en": "Through",
+      "bn": "মাধ্যমে"
+    },
+    "parts_of_speech": ["preposition", "adverb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Moving in one side and out of the other side of (an opening, channel, or location)."
+      },
+      {
+        "lang": "bn",
+        "text": "(একটি খোলা, চ্যানেল বা অবস্থানের) এক পাশ দিয়ে ভিতরে এবং অন্য পাশ দিয়ে বাইরে যাওয়া।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The train went through a tunnel."
+      },
+      {
+        "lang": "bn",
+        "text": "ট্রেনটি একটি টানেলের মধ্য দিয়ে গিয়েছিল।"
+      }
+    ],
+    "synonyms": {
+      "en": ["via", "by means of", "throughout"],
+      "bn": ["দিয়ে", "সারাদিন"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 870,
+    "word": {
+      "en": "Pope",
+      "bn": "পোপ"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "The Bishop of Rome as head of the Roman Catholic Church."
+      },
+      {
+        "lang": "bn",
+        "text": "রোমান ক্যাথলিক চার্চের প্রধান হিসাবে রোমের বিশপ।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The Pope lives in the Vatican City."
+      },
+      {
+        "lang": "bn",
+        "text": "পোপ ভ্যাটিকান সিটিতে বাস করেন।"
+      }
+    ],
+    "synonyms": {
+      "en": ["pontiff"],
+      "bn": ["ধর্মগুরু"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 871,
+    "word": {
+      "en": "Assure",
+      "bn": "আশ্বাস দেওয়া"
+    },
+    "parts_of_speech": ["verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Tell someone something positively or confidently to dispel any doubts they may have."
+      },
+      {
+        "lang": "bn",
+        "text": "কাউকে কোনো সন্দেহ দূর করার জন্য ইতিবাচকভাবে বা আত্মবিশ্বাসের সাথে কিছু বলা।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "I can assure you that everything will be fine."
+      },
+      {
+        "lang": "bn",
+        "text": "আমি আপনাকে আশ্বাস দিতে পারি যে সবকিছু ঠিক হয়ে যাবে।"
+      }
+    ],
+    "synonyms": {
+      "en": ["reassure", "guarantee", "convince", "ensure"],
+      "bn": ["নিশ্চিত করা", "প্রতিশ্রুতি দেওয়া"]
+    },
+    "antonyms": {
+      "en": ["doubt"],
+      "bn": ["সন্দেহ করা"]
+    }
+  },
+  {
+    "id": 872,
+    "word": {
+      "en": "Nervous",
+      "bn": "নার্ভাস"
+    },
+    "parts_of_speech": ["adjective"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Easily agitated or alarmed; tending to be anxious; highly strung."
+      },
+      {
+        "lang": "bn",
+        "text": "সহজে উত্তেজিত বা শঙ্কিত; উদ্বিগ্ন হওয়ার প্রবণতা; অত্যন্ত সংবেদনশীল।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He felt nervous before the exam."
+      },
+      {
+        "lang": "bn",
+        "text": "পরীক্ষার আগে সে নার্ভাস বোধ করছিল।"
+      }
+    ],
+    "synonyms": {
+      "en": ["anxious", "worried", "tense", "apprehensive"],
+      "bn": ["উদ্বিগ্ন", "চিন্তিত", "ভীত"]
+    },
+    "antonyms": {
+      "en": ["calm", "relaxed", "confident"],
+      "bn": ["শান্ত", "স্বচ্ছন্দ", "আত্মবিশ্বাসী"]
+    }
+  },
+  {
+    "id": 873,
+    "word": {
+      "en": "Distinction",
+      "bn": "পার্থক্য"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A difference or contrast between similar things or people."
+      },
+      {
+        "lang": "bn",
+        "text": "অনুরূপ জিনিস বা মানুষের মধ্যে একটি পার্থক্য বা বৈসাদৃশ্য।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "There is a clear distinction between the two."
+      },
+      {
+        "lang": "bn",
+        "text": "দুটির মধ্যে একটি স্পষ্ট পার্থক্য রয়েছে।"
+      }
+    ],
+    "synonyms": {
+      "en": ["difference", "contrast", "uniqueness", "excellence"],
+      "bn": ["বৈসাদৃশ্য", "স্বাতন্ত্র্য", "শ্রেষ্ঠত্ব"]
+    },
+    "antonyms": {
+      "en": ["similarity", "sameness"],
+      "bn": ["সাদৃশ্য", "অভিন্নতা"]
+    }
+  },
+  {
+    "id": 874,
+    "word": {
+      "en": "Deck",
+      "bn": "ডেক"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A floor of a ship, especially the upper, open level extending for the full length of the vessel."
+      },
+      {
+        "lang": "bn",
+        "text": "একটি জাহাজের একটি তলা, বিশেষ করে উপরের, খোলা স্তর যা জাহাজের পুরো দৈর্ঘ্য জুড়ে বিস্তৃত।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "We stood on the deck of the ship."
+      },
+      {
+        "lang": "bn",
+        "text": "আমরা জাহাজের ডেকে দাঁড়িয়েছিলাম।"
+      }
+    ],
+    "synonyms": {
+      "en": ["floor", "level", "veranda"],
+      "bn": ["তলা", "বারান্দা"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 875,
+    "word": {
+      "en": "Warranty",
+      "bn": "ওয়ারেন্টি"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A written guarantee, promising to repair or replace an article if necessary within a specified period."
+      },
+      {
+        "lang": "bn",
+        "text": "একটি লিখিত গ্যারান্টি, যা একটি নির্দিষ্ট সময়ের মধ্যে প্রয়োজনে একটি পণ্য মেরামত বা প্রতিস্থাপনের প্রতিশ্রুতি দেয়।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "Does this phone have a warranty?"
+      },
+      {
+        "lang": "bn",
+        "text": "এই ফোনটির কি ওয়ারেন্টি আছে?"
+      }
+    ],
+    "synonyms": {
+      "en": ["guarantee", "assurance", "promise"],
+      "bn": ["গ্যারান্টি", "আশ্বাস", "প্রতিশ্রুতি"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 876,
+    "word": {
+      "en": "Occasions",
+      "bn": "অনুষ্ঠান"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A particular time or instance of an event."
+      },
+      {
+        "lang": "bn",
+        "text": "একটি ঘটনার একটি নির্দিষ্ট সময় বা উদাহরণ।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "Weddings are happy occasions."
+      },
+      {
+        "lang": "bn",
+        "text": "বিয়ে হলো আনন্দময় অনুষ্ঠান।"
+      }
+    ],
+    "synonyms": {
+      "en": ["events", "times", "instances", "celebrations"],
+      "bn": ["ঘটনা", "সময়", "উৎসব"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 877,
+    "word": {
+      "en": "Vague",
+      "bn": "অস্পষ্ট"
+    },
+    "parts_of_speech": ["adjective"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Of uncertain, indefinite, or unclear character or meaning."
+      },
+      {
+        "lang": "bn",
+        "text": "অনিশ্চিত, অনির্দিষ্ট বা অস্পষ্ট চরিত্র বা অর্থ।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He gave a vague answer."
+      },
+      {
+        "lang": "bn",
+        "text": "সে একটি অস্পষ্ট উত্তর দিল।"
+      }
+    ],
+    "synonyms": {
+      "en": ["unclear", "indistinct", "indefinite", "hazy"],
+      "bn": ["অনির্দিষ্ট", "ঝাপসা", "দুর্বোধ্য"]
+    },
+    "antonyms": {
+      "en": ["clear", "precise", "definite"],
+      "bn": ["স্পষ্ট", "নির্ভুল", "নির্দিষ্ট"]
+    }
+  },
+  {
+    "id": 878,
+    "word": {
+      "en": "Dawn",
+      "bn": "ভোর"
+    },
+    "parts_of_speech": ["noun", "verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "The first appearance of light in the sky before sunrise."
+      },
+      {
+        "lang": "bn",
+        "text": "সূর্যোদয়ের আগে আকাশে আলোর প্রথম আবির্ভাব।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "We woke up at dawn."
+      },
+      {
+        "lang": "bn",
+        "text": "আমরা ভোরে ঘুম থেকে উঠেছিলাম।"
+      }
+    ],
+    "synonyms": {
+      "en": ["daybreak", "sunrise", "beginning"],
+      "bn": ["প্রভাত", "ঊষা", "শুরু"]
+    },
+    "antonyms": {
+      "en": ["dusk", "sunset", "end"],
+      "bn": ["গোধূলি", "সূর্যাস্ত", "শেষ"]
+    }
+  },
+  {
+    "id": 879,
+    "word": {
+      "en": "Performing",
+      "bn": "পরিবেশন করা"
+    },
+    "parts_of_speech": ["verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Presenting (a play, concert, or other form of entertainment) to an audience."
+      },
+      {
+        "lang": "bn",
+        "text": "শ্রোতাদের কাছে (একটি নাটক, কনসার্ট বা অন্য কোনো বিনোদন) উপস্থাপন করা।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The band is performing on stage."
+      },
+      {
+        "lang": "bn",
+        "text": "ব্যান্ডটি মঞ্চে পরিবেশন করছে।"
+      }
+    ],
+    "synonyms": {
+      "en": ["acting", "playing", "executing"],
+      "bn": ["অভিনয় করা", "বাজানো", "সম্পাদন করা"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 880,
+    "word": {
+      "en": "Claims",
+      "bn": "দাবি"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "An assertion of the truth of something, typically one that is disputed or in doubt."
+      },
+      {
+        "lang": "bn",
+        "text": "কোনো কিছুর সত্যতার একটি দাবি, সাধারণত যা বিতর্কিত বা সন্দেহের মধ্যে থাকে।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He made false claims about his qualifications."
+      },
+      {
+        "lang": "bn",
+        "text": "তিনি তার যোগ্যতা সম্পর্কে মিথ্যা দাবি করেছিলেন।"
+      }
+    ],
+    "synonyms": {
+      "en": ["assertions", "declarations", "allegations"],
+      "bn": ["দাবিদাওয়া", "অভিযোগ"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 881,
+    "word": {
+      "en": "United",
+      "bn": "একত্রিত"
+    },
+    "parts_of_speech": ["adjective", "verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Joined together politically, for a common purpose, or by common feelings."
+      },
+      {
+        "lang": "bn",
+        "text": "রাজনৈতিকভাবে, একটি সাধারণ উদ্দেশ্যে বা সাধারণ অনুভূতির দ্বারা একসাথে যুক্ত।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The team was united in their goal."
+      },
+      {
+        "lang": "bn",
+        "text": "দলটি তাদের লক্ষ্যে একত্রিত ছিল।"
+      }
+    ],
+    "synonyms": {
+      "en": ["joined", "combined", "unified"],
+      "bn": ["সংযুক্ত", "মিলিত", "ঐক্যবদ্ধ"]
+    },
+    "antonyms": {
+      "en": ["divided", "separated"],
+      "bn": ["বিভক্ত", "পৃথক"]
+    }
+  },
+  {
+    "id": 882,
+    "word": {
+      "en": "Poured",
+      "bn": "ঢেলেছিল"
+    },
+    "parts_of_speech": ["verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Caused (a liquid) to flow from a container in a steady stream."
+      },
+      {
+        "lang": "bn",
+        "text": "একটি পাত্র থেকে (একটি তরল) একটি স্থির ধারায় প্রবাহিত করেছিল।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "She poured the milk into the glass."
+      },
+      {
+        "lang": "bn",
+        "text": "সে গ্লাসে দুধ ঢেলেছিল।"
+      }
+    ],
+    "synonyms": {
+      "en": ["spilled", "decanted", "streamed"],
+      "bn": ["প্রবাহিত করেছিল"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 883,
+    "word": {
+      "en": "Farm",
+      "bn": "খামার"
+    },
+    "parts_of_speech": ["noun", "verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "An area of land and its buildings used for growing crops and rearing animals, typically under the control of one owner or manager."
+      },
+      {
+        "lang": "bn",
+        "text": "একটি জমির এলাকা এবং তার ভবনগুলো যা ফসল ফলানো এবং পশু পালনের জন্য ব্যবহৃত হয়, সাধারণত একজন মালিক বা ব্যবস্থাপকের নিয়ন্ত্রণে।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He works on a farm."
+      },
+      {
+        "lang": "bn",
+        "text": "সে একটি খামারে কাজ করে।"
+      }
+    ],
+    "synonyms": {
+      "en": ["ranch", "plantation", "homestead"],
+      "bn": ["কৃষি ক্ষেত্র"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 884,
+    "word": {
+      "en": "Trace",
+      "bn": "চিহ্ন"
+    },
+    "parts_of_speech": ["noun", "verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Find or discover by investigation."
+      },
+      {
+        "lang": "bn",
+        "text": "তদন্তের মাধ্যমে খুঁজে বের করা বা আবিষ্কার করা।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The police could not find any trace of the thief."
+      },
+      {
+        "lang": "bn",
+        "text": "পুলিশ চোরের কোনো চিহ্ন খুঁজে পায়নি।"
+      }
+    ],
+    "synonyms": {
+      "en": ["mark", "sign", "vestige", "track"],
+      "bn": ["স след", "পদচিহ্ন", "অনুসরণ করা"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 885,
+    "word": {
+      "en": "Rose",
+      "bn": "গোলাপ"
+    },
+    "parts_of_speech": ["noun", "verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A thorny bush or shrub that typically bears fragrant flowers, widely grown in gardens. Also, past tense of rise."
+      },
+      {
+        "lang": "bn",
+        "text": "একটি কাঁটাযুক্ত ঝোপ বা গুল্ম যা সাধারণত সুগন্ধি ফুল ধারণ করে, যা বাগানে ব্যাপকভাবে জন্মায়। এছাড়াও, 'rise' বা ওঠা-এর অতীত রূপ।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He gave her a red rose."
+      },
+      {
+        "lang": "bn",
+        "text": "সে তাকে একটি লাল গোলাপ দিল।"
+      }
+    ],
+    "synonyms": {
+      "en": ["flower", "ascended", "climbed"],
+      "bn": ["ফুল", "উঠেছিল"]
+    },
+    "antonyms": {
+      "en": ["fell", "descended"],
+      "bn": ["পড়েছিল", "নেমেছিল"]
+    }
+  },
+  {
+    "id": 886,
+    "word": {
+      "en": "Bade",
+      "bn": "আদেশ দিয়েছিল"
+    },
+    "parts_of_speech": ["verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Past tense of bid; command or order (someone) to do something."
+      },
+      {
+        "lang": "bn",
+        "text": "'bid' বা আদেশ দেওয়া-এর অতীত রূপ; কাউকে কিছু করার জন্য নির্দেশ বা আদেশ দেওয়া।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The king bade his soldiers to attack."
+      },
+      {
+        "lang": "bn",
+        "text": "রাজা তার সৈন্যদের আক্রমণ করার আদেশ দিয়েছিলেন।"
+      }
+    ],
+    "synonyms": {
+      "en": ["commanded", "ordered", "instructed"],
+      "bn": ["নির্দেশ দিয়েছিল"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 887,
+    "word": {
+      "en": "Opposed",
+      "bn": "বিরোধী"
+    },
+    "parts_of_speech": ["adjective", "verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Eager to prevent or put an end to; disapproving of or disagreeing with."
+      },
+      {
+        "lang": "bn",
+        "text": "প্রতিরোধ বা শেষ করতে আগ্রহী; অসমর্থন বা ভিন্নমত পোষণকারী।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He is opposed to the new plan."
+      },
+      {
+        "lang": "bn",
+        "text": "তিনি নতুন পরিকল্পনার বিরোধী।"
+      }
+    ],
+    "synonyms": {
+      "en": ["against", "anti", "contrary to"],
+      "bn": ["বিপক্ষে", "বিপরীত"]
+    },
+    "antonyms": {
+      "en": ["in favor of", "for"],
+      "bn": ["পক্ষে"]
+    }
+  },
+  {
+    "id": 888,
+    "word": {
+      "en": "Permit",
+      "bn": "অনুমতি দেওয়া"
+    },
+    "parts_of_speech": ["verb", "noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Officially allow (someone) to do something."
+      },
+      {
+        "lang": "bn",
+        "text": "আনুষ্ঠানিকভাবে (কাউকে) কিছু করার অনুমতি দেওয়া।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "Smoking is not permitted here."
+      },
+      {
+        "lang": "bn",
+        "text": "এখানে ধূমপান করার অনুমতি নেই।"
+      }
+    ],
+    "synonyms": {
+      "en": ["allow", "authorize", "let", "license"],
+      "bn": ["অনুমোদন করা", "ছাড়পত্র দেওয়া"]
+    },
+    "antonyms": {
+      "en": ["forbid", "prohibit", "ban"],
+      "bn": ["নিষেধ করা", "নিষিদ্ধ করা"]
+    }
+  },
+  {
+    "id": 889,
+    "word": {
+      "en": "Stronger",
+      "bn": "আরও শক্তিশালী"
+    },
+    "parts_of_speech": ["adjective"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Comparative form of strong; having the power to move heavy weights or perform other physically demanding tasks."
+      },
+      {
+        "lang": "bn",
+        "text": "'strong' বা শক্তিশালী-এর তুলনামূলক রূপ; ভারী ওজন সরানোর বা অন্যান্য শারীরিকভাবে কঠিন কাজ করার ক্ষমতা থাকা।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He is stronger than me."
+      },
+      {
+        "lang": "bn",
+        "text": "সে আমার চেয়ে বেশি শক্তিশালী।"
+      }
+    ],
+    "synonyms": {
+      "en": ["more powerful", "tougher", "sturdier"],
+      "bn": ["অধিকতর বলবান", "কঠিনতর"]
+    },
+    "antonyms": {
+      "en": ["weaker", "feebler"],
+      "bn": ["দুর্বলতর"]
+    }
+  },
+  {
+    "id": 890,
+    "word": {
+      "en": "Rude",
+      "bn": "অভদ্র"
+    },
+    "parts_of_speech": ["adjective"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Offensively impolite or ill-mannered."
+      },
+      {
+        "lang": "bn",
+        "text": "আক্রমণাত্মকভাবে অভদ্র বা অশিষ্ট।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "It is rude to interrupt someone."
+      },
+      {
+        "lang": "bn",
+        "text": "কাউকে বাধা দেওয়া অভদ্রতা।"
+      }
+    ],
+    "synonyms": {
+      "en": ["impolite", "discourteous", "insolent"],
+      "bn": ["অশিষ্ট", "বেয়াদব"]
+    },
+    "antonyms": {
+      "en": ["polite", "courteous", "civil"],
+      "bn": ["ভদ্র", "শিষ্ট", "সভ্য"]
+    }
+  },
+  {
+    "id": 891,
+    "word": {
+      "en": "Deny",
+      "bn": "অস্বীকার করা"
+    },
+    "parts_of_speech": ["verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "State that one refuses to admit the truth or existence of."
+      },
+      {
+        "lang": "bn",
+        "text": "কোনো কিছুর সত্যতা বা অস্তিত্ব স্বীকার করতে অস্বীকার করা।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He denied the accusation."
+      },
+      {
+        "lang": "bn",
+        "text": "সে অভিযোগ অস্বীকার করেছে।"
+      }
+    ],
+    "synonyms": {
+      "en": ["contradict", "refute", "reject"],
+      "bn": ["খণ্ডন করা", "প্রত্যাখ্যান করা"]
+    },
+    "antonyms": {
+      "en": ["admit", "confess", "accept"],
+      "bn": ["স্বীকার করা", "মেনে নেওয়া"]
+    }
+  },
+  {
+    "id": 892,
+    "word": {
+      "en": "Secured",
+      "bn": "সুরক্ষিত"
+    },
+    "parts_of_speech": ["verb", "adjective"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Fixed or fastened so as not to give way, become loose, or be lost."
+      },
+      {
+        "lang": "bn",
+        "text": "এমনভাবে স্থির বা বাঁধা যাতে সরে না যায়, আলগা না হয় বা হারিয়ে না যায়।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He secured a good job."
+      },
+      {
+        "lang": "bn",
+        "text": "সে একটি ভালো চাকরি সুরক্ষিত করেছে।"
+      }
+    ],
+    "synonyms": {
+      "en": ["fastened", "fixed", "obtained", "safe"],
+      "bn": ["বাঁধা", "স্থির", "প্রাপ্ত", "নিরাপদ"]
+    },
+    "antonyms": {
+      "en": ["insecure", "loose"],
+      "bn": ["অনিরাপদ", "আলগা"]
+    }
+  },
+  {
+    "id": 893,
+    "word": {
+      "en": "Constitution",
+      "bn": "সংবিধান"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A body of fundamental principles or established precedents according to which a state or other organization is acknowledged to be governed."
+      },
+      {
+        "lang": "bn",
+        "text": "মৌলিক নীতি বা প্রতিষ্ঠিত নজিরের একটি সংস্থা যার অনুসারে একটি রাষ্ট্র বা অন্য কোনো সংগঠন শাসিত বলে স্বীকৃত।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The constitution guarantees freedom of speech."
+      },
+      {
+        "lang": "bn",
+        "text": "সংবিধান বাকস্বাধীনতার নিশ্চয়তা দেয়।"
+      }
+    ],
+    "synonyms": {
+      "en": ["charter", "law", "code"],
+      "bn": ["শাসনতন্ত্র", "আইন"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 894,
+    "word": {
+      "en": "Instinct",
+      "bn": "সহজাত প্রবৃত্তি"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "An innate, typically fixed pattern of behavior in animals in response to certain stimuli."
+      },
+      {
+        "lang": "bn",
+        "text": "নির্দিষ্ট উদ্দীপনার প্রতিক্রিয়ায় প্রাণীদের মধ্যে একটি সহজাত, সাধারণত স্থির আচরণের ধরণ।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "Birds build nests by instinct."
+      },
+      {
+        "lang": "bn",
+        "text": "পাখিরা সহজাত প্রবৃত্তি দ্বারা বাসা তৈরি করে।"
+      }
+    ],
+    "synonyms": {
+      "en": ["intuition", "impulse", "natural tendency"],
+      "bn": ["স্বজ্ঞা", "আবেগ", "প্রাকৃতিক প্রবণতা"]
+    },
+    "antonyms": {
+      "en": ["reason", "learning"],
+      "bn": ["যুক্তি", "শিক্ষা"]
+    }
+  },
+  {
+    "id": 895,
+    "word": {
+      "en": "Inches",
+      "bn": "ইঞ্চি"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A unit of linear measure equal to one twelfth of a foot (2.54 cm)."
+      },
+      {
+        "lang": "bn",
+        "text": "এক ফুটের বারো ভাগের এক ভাগের সমান রৈখিক পরিমাপের একটি একক (২.৫৪ সেমি)।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The snake was twelve inches long."
+      },
+      {
+        "lang": "bn",
+        "text": "সাপটি বারো ইঞ্চি লম্বা ছিল।"
+      }
+    ],
+    "synonyms": {
+      "en": [],
+      "bn": []
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 896,
+    "word": {
+      "en": "Brings",
+      "bn": "আনে"
+    },
+    "parts_of_speech": ["verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Third-person singular present tense of bring; take or go with (someone or something) to a place."
+      },
+      {
+        "lang": "bn",
+        "text": "'bring' বা আনা-এর তৃতীয় পুরুষ একবচন বর্তমান কাল; (কাউকে বা কিছুকে) সাথে নিয়ে কোনো স্থানে যাওয়া।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He always brings flowers."
+      },
+      {
+        "lang": "bn",
+        "text": "সে সবসময় ফুল আনে।"
+      }
+    ],
+    "synonyms": {
+      "en": ["carries", "fetches", "causes"],
+      "bn": ["বহন করে", "কারণ হয়"]
+    },
+    "antonyms": {
+      "en": ["takes", "sends"],
+      "bn": ["নিয়ে যায়", "পাঠায়"]
+    }
+  },
+  {
+    "id": 897,
+    "word": {
+      "en": "Experienced",
+      "bn": "অভিজ্ঞ"
+    },
+    "parts_of_speech": ["adjective", "verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Having knowledge or skill in a particular field, especially a profession or job, gained over a period of time."
+      },
+      {
+        "lang": "bn",
+        "text": "একটি নির্দিষ্ট ক্ষেত্রে, বিশেষ করে একটি পেশা বা চাকরিতে, সময়ের সাথে অর্জিত জ্ঞান বা দক্ষতা থাকা।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He is an experienced driver."
+      },
+      {
+        "lang": "bn",
+        "text": "তিনি একজন অভিজ্ঞ চালক।"
+      }
+    ],
+    "synonyms": {
+      "en": ["skilled", "proficient", "seasoned", "veteran"],
+      "bn": ["দক্ষ", "পারদর্শী", "জ্ঞানী"]
+    },
+    "antonyms": {
+      "en": ["inexperienced", "novice", "new"],
+      "bn": ["অনভিজ্ঞ", "নবীন"]
+    }
+  },
+  {
+    "id": 898,
+    "word": {
+      "en": "Entitled",
+      "bn": "অধিকারী"
+    },
+    "parts_of_speech": ["adjective"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Believing oneself to be inherently deserving of privileges or special treatment."
+      },
+      {
+        "lang": "bn",
+        "text": "নিজেকে সহজাতভাবে সুযোগ-সুবিধা বা বিশেষ আচরণের যোগ্য বলে বিশ্বাস করা।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "You are entitled to a refund."
+      },
+      {
+        "lang": "bn",
+        "text": "আপনি একটি ফেরত পাওয়ার অধিকারী।"
+      }
+    ],
+    "synonyms": {
+      "en": ["qualified", "eligible", "authorized"],
+      "bn": ["যোগ্য", "অনুমোদিত"]
+    },
+    "antonyms": {
+      "en": ["disqualified", "ineligible"],
+      "bn": ["অযোগ্য"]
+    }
+  },
+  {
+    "id": 899,
+    "word": {
+      "en": "Purposes",
+      "bn": "উদ্দেশ্য"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "The reason for which something is done or created or for which something exists."
+      },
+      {
+        "lang": "bn",
+        "text": "যে কারণে কিছু করা বা তৈরি করা হয় বা যার জন্য কিছুর অস্তিত্ব থাকে।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The building is used for various purposes."
+      },
+      {
+        "lang": "bn",
+        "text": "ভবনটি বিভিন্ন উদ্দেশ্যে ব্যবহৃত হয়।"
+      }
+    ],
+    "synonyms": {
+      "en": ["reasons", "intentions", "goals", "aims"],
+      "bn": ["কারণ", "লক্ষ্য", "অভিপ্রায়"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 900,
+    "word": {
+      "en": "Mrs",
+      "bn": "মিসেস"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A title used before a surname or full name to address or refer to a married woman."
+      },
+      {
+        "lang": "bn",
+        "text": "একজন বিবাহিত মহিলাকে সম্বোধন বা উল্লেখ করার জন্য একটি পদবি বা পুরো নামের আগে ব্যবহৃত একটি শিরোনাম।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "Mrs. Smith is our neighbor."
+      },
+      {
+        "lang": "bn",
+        "text": "মিসেস স্মিথ আমাদের প্রতিবেশী।"
+      }
+    ],
+    "synonyms": {
+      "en": [],
+      "bn": ["শ্রীমতি"]
+    },
+    "antonyms": {
+      "en": ["Mr", "Miss"],
+      "bn": ["জনাব", "কুমারী"]
+    }
+  },
+  {
+    "id": 901,
+    "word": {
+      "en": "Entering",
+      "bn": "প্রবেশ করা"
+    },
+    "parts_of_speech": ["verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Coming or going into (a place)."
+      },
+      {
+        "lang": "bn",
+        "text": "(একটি জায়গায়) আসা বা যাওয়া।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He was seen entering the building."
+      },
+      {
+        "lang": "bn",
+        "text": "তাকে ভবনে প্রবেশ করতে দেখা গিয়েছিল।"
+      }
+    ],
+    "synonyms": {
+      "en": ["coming in", "going in", "arriving"],
+      "bn": ["ঢোকা", "আগমন করা"]
+    },
+    "antonyms": {
+      "en": ["exiting", "leaving"],
+      "bn": ["বের হওয়া", "প্রস্থান করা"]
+    }
+  },
+  {
+    "id": 902,
+    "word": {
+      "en": "Verse",
+      "bn": "পদ্য"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Writing arranged with a metrical rhythm, typically having a rhyme."
+      },
+      {
+        "lang": "bn",
+        "text": "একটি ছন্দোবদ্ধ তালের সাথে সাজানো লেখা, সাধারণত যার ছড়া থাকে।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The poem has ten verses."
+      },
+      {
+        "lang": "bn",
+        "text": "কবিতাটিতে দশটি পদ্য আছে।"
+      }
+    ],
+    "synonyms": {
+      "en": ["poetry", "rhyme", "stanza"],
+      "bn": ["কবিতা", "ছড়া", "স্তবক"]
+    },
+    "antonyms": {
+      "en": ["prose"],
+      "bn": ["গদ্য"]
+    }
+  },
+  {
+    "id": 903,
+    "word": {
+      "en": "Leader",
+      "bn": "নেতা"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "The person who leads or commands a group, organization, or country."
+      },
+      {
+        "lang": "bn",
+        "text": "যে ব্যক্তি একটি দল, সংগঠন বা দেশকে নেতৃত্ব বা আদেশ দেয়।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He was a great leader."
+      },
+      {
+        "lang": "bn",
+        "text": "তিনি একজন মহান নেতা ছিলেন।"
+      }
+    ],
+    "synonyms": {
+      "en": ["chief", "head", "commander", "ruler"],
+      "bn": ["প্রধান", "অধিনায়ক", "শাসক"]
+    },
+    "antonyms": {
+      "en": ["follower", "subordinate"],
+      "bn": ["অনুসারী", "অধীনস্থ"]
+    }
+  },
+  {
+    "id": 904,
+    "word": {
+      "en": "Charged",
+      "bn": "অভিযুক্ত"
+    },
+    "parts_of_speech": ["verb", "adjective"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Formally accused of something, especially an offense under law."
+      },
+      {
+        "lang": "bn",
+        "text": "আনুষ্ঠানিকভাবে কোনো কিছুর জন্য অভিযুক্ত, বিশেষ করে আইনের অধীনে একটি অপরাধ।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He was charged with theft."
+      },
+      {
+        "lang": "bn",
+        "text": "তার বিরুদ্ধে চুরির অভিযোগ আনা হয়েছিল।"
+      }
+    ],
+    "synonyms": {
+      "en": ["accused", "indicted", "loaded"],
+      "bn": ["অভিযুক্ত করা", "বোঝাই করা"]
+    },
+    "antonyms": {
+      "en": ["acquitted", "cleared"],
+      "bn": ["মুক্তি দেওয়া", "খালাস করা"]
+    }
+  },
+  {
+    "id": 905,
+    "word": {
+      "en": "Reports",
+      "bn": "প্রতিবেদন"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "An account given of a particular matter, especially in the form of an official document, after thorough investigation or consideration by an appointed person or body."
+      },
+      {
+        "lang": "bn",
+        "text": "একটি নির্দিষ্ট বিষয়ের একটি বিবরণ, বিশেষ করে একটি সরকারী নথির আকারে, একটি নিযুক্ত ব্যক্তি বা সংস্থার দ্বারা পুঙ্খানুপুঙ্খ তদন্ত বা বিবেচনার পরে।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The news reports were shocking."
+      },
+      {
+        "lang": "bn",
+        "text": "সংবাদ প্রতিবেদনগুলো মর্মান্তিক ছিল।"
+      }
+    ],
+    "synonyms": {
+      "en": ["accounts", "statements", "records"],
+      "bn": ["বিবরণ", "বিবৃতি", "রেকর্ড"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 906,
+    "word": {
+      "en": "Trademark",
+      "bn": "ট্রেডমার্ক"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A symbol, word, or words legally registered or established by use as representing a company or product."
+      },
+      {
+        "lang": "bn",
+        "text": "একটি প্রতীক, শব্দ বা শব্দগুচ্ছ যা আইনত নিবন্ধিত বা ব্যবহারের দ্বারা একটি কোম্পানি বা পণ্যকে প্রতিনিধিত্ব করার জন্য প্রতিষ্ঠিত।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The company's logo is a registered trademark."
+      },
+      {
+        "lang": "bn",
+        "text": "কোম্পানির লোগো একটি নিবন্ধিত ট্রেডমার্ক।"
+      }
+    ],
+    "synonyms": {
+      "en": ["logo", "brand", "symbol"],
+      "bn": ["লোগো", "ব্র্যান্ড", "প্রতীক"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 907,
+    "word": {
+      "en": "Dim",
+      "bn": "ম্লান"
+    },
+    "parts_of_speech": ["adjective", "verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "(Of a light, color, or object) not shining brightly or clearly."
+      },
+      {
+        "lang": "bn",
+        "text": "(একটি আলো, রঙ বা বস্তুর) উজ্জ্বল বা পরিষ্কারভাবে জ্বলছে না।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The room was lit by a dim light."
+      },
+      {
+        "lang": "bn",
+        "text": "ঘরটি একটি ম্লান আলোতে আলোকিত ছিল।"
+      }
+    ],
+    "synonyms": {
+      "en": ["faint", "weak", "dull", "dark"],
+      "bn": ["অস্পষ্ট", "দুর্বল", "অনুজ্জ্বল"]
+    },
+    "antonyms": {
+      "en": ["bright", "brilliant", "clear"],
+      "bn": ["উজ্জ্বল", "পরিষ্কার"]
+    }
+  },
+  {
+    "id": 908,
+    "word": {
+      "en": "Derive",
+      "bn": "উদ্ভূত হওয়া"
+    },
+    "parts_of_speech": ["verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Obtain something from (a specified source)."
+      },
+      {
+        "lang": "bn",
+        "text": "(একটি নির্দিষ্ট উৎস) থেকে কিছু প্রাপ্ত করা।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "Many English words derive from French."
+      },
+      {
+        "lang": "bn",
+        "text": "অনেক ইংরেজি শব্দ ফরাসি থেকে উদ্ভূত হয়েছে।"
+      }
+    ],
+    "synonyms": {
+      "en": ["obtain", "get", "gain", "originate"],
+      "bn": ["প্রাপ্ত হওয়া", "লাভ করা"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 909,
+    "word": {
+      "en": "Throat",
+      "bn": "গলা"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "The passage that leads from the back of the mouth of a person or animal."
+      },
+      {
+        "lang": "bn",
+        "text": "একজন ব্যক্তি বা প্রাণীর মুখের পিছন থেকে যে পথটি যায়।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "I have a sore throat."
+      },
+      {
+        "lang": "bn",
+        "text": "আমার গলা ব্যথা করছে।"
+      }
+    ],
+    "synonyms": {
+      "en": ["gullet", "esophagus"],
+      "bn": ["কণ্ঠনালী", "গলবিল"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 910,
+    "word": {
+      "en": "Royal",
+      "bn": "রাজকীয়"
+    },
+    "parts_of_speech": ["adjective"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Having the status of a king or queen or a member of their family."
+      },
+      {
+        "lang": "bn",
+        "text": "একজন রাজা বা রানী বা তাদের পরিবারের সদস্যের মর্যাদা থাকা।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The royal family attended the ceremony."
+      },
+      {
+        "lang": "bn",
+        "text": "রাজকীয় পরিবার অনুষ্ঠানে যোগ দিয়েছিল।"
+      }
+    ],
+    "synonyms": {
+      "en": ["regal", "kingly", "queenly", "majestic"],
+      "bn": ["রাজকীয়", "মহিমান্বিত"]
+    },
+    "antonyms": {
+      "en": ["common", "humble"],
+      "bn": ["সাধারণ", "নম্র"]
+    }
+  },
+  {
+    "id": 911,
+    "word": {
+      "en": "Hit",
+      "bn": "আঘাত করা"
+    },
+    "parts_of_speech": ["verb", "noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Bring one's hand or a tool or weapon into contact with (someone or something) quickly and forcefully."
+      },
+      {
+        "lang": "bn",
+        "text": "দ্রুত এবং জোর করে (কারও বা কিছুর) সাথে নিজের হাত বা একটি সরঞ্জাম বা অস্ত্র সংস্পর্শে আনা।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He hit the ball with the bat."
+      },
+      {
+        "lang": "bn",
+        "text": "সে ব্যাট দিয়ে বলটিকে আঘাত করেছিল।"
+      }
+    ],
+    "synonyms": {
+      "en": ["strike", "beat", "punch", "success"],
+      "bn": ["মারা", "সফলতা", "আঘাত"]
+    },
+    "antonyms": {
+      "en": ["miss", "failure"],
+      "bn": ["ব্যর্থতা"]
+    }
+  },
+  {
+    "id": 912,
+    "word": {
+      "en": "Desperate",
+      "bn": "মরিয়া"
+    },
+    "parts_of_speech": ["adjective"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Feeling, showing, or involving a hopeless sense that a situation is so bad as to be impossible to deal with."
+      },
+      {
+        "lang": "bn",
+        "text": "একটি হতাশাজনক অনুভূতি অনুভব করা, দেখানো বা জড়িত থাকা যে একটি পরিস্থিতি এত খারাপ যে তা মোকাবেলা করা অসম্ভব।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He was desperate for a job."
+      },
+      {
+        "lang": "bn",
+        "text": "সে একটি চাকরির জন্য মরিয়া ছিল।"
+      }
+    ],
+    "synonyms": {
+      "en": ["hopeless", "frantic", "reckless"],
+      "bn": ["হতাশ", "বেপরোয়া"]
+    },
+    "antonyms": {
+      "en": ["hopeful", "calm"],
+      "bn": ["আশাবাদী", "শান্ত"]
+    }
+  },
+  {
+    "id": 913,
+    "word": {
+      "en": "Next",
+      "bn": "পরবর্তী"
+    },
+    "parts_of_speech": ["adjective", "adverb", "noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Coming immediately after the present one in time, order, or space."
+      },
+      {
+        "lang": "bn",
+        "text": "সময়, ক্রম বা স্থানে বর্তমানের ঠিক পরে আসছে।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "I will see you next week."
+      },
+      {
+        "lang": "bn",
+        "text": "আমি আগামী সপ্তাহে আপনার সাথে দেখা করব।"
+      }
+    ],
+    "synonyms": {
+      "en": ["following", "subsequent", "coming"],
+      "bn": ["আগামী", "এরপরে"]
+    },
+    "antonyms": {
+      "en": ["previous", "last"],
+      "bn": ["পূর্ববর্তী", "গত"]
+    }
+  },
+  {
+    "id": 914,
+    "word": {
+      "en": "Crowded",
+      "bn": "ভিড়"
+    },
+    "parts_of_speech": ["adjective"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "(Of a space) full of people, leaving little or no room for movement; packed."
+      },
+      {
+        "lang": "bn",
+        "text": "(একটি স্থানের) মানুষে পূর্ণ, চলাফেরার জন্য সামান্য বা কোনো জায়গা নেই; ঠাসা।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The market was very crowded."
+      },
+      {
+        "lang": "bn",
+        "text": "বাজারে খুব ভিড় ছিল।"
+      }
+    ],
+    "synonyms": {
+      "en": ["packed", "jammed", "thronged"],
+      "bn": ["জনাকীর্ণ", "ভরপুর"]
+    },
+    "antonyms": {
+      "en": ["empty", "deserted"],
+      "bn": ["খালি", "জনশূন্য"]
+    }
+  },
+  {
+    "id": 915,
+    "word": {
+      "en": "Meal",
+      "bn": "খাবার"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "An occasion when food is eaten, or the food that is eaten on such an occasion."
+      },
+      {
+        "lang": "bn",
+        "text": "একটি অনুষ্ঠান যখন খাবার খাওয়া হয়, বা এমন অনুষ্ঠানে যে খাবার খাওয়া হয়।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "Dinner is my favorite meal of the day."
+      },
+      {
+        "lang": "bn",
+        "text": "রাতের খাবার আমার দিনের প্রিয় খাবার।"
+      }
+    ],
+    "synonyms": {
+      "en": ["repast", "fare", "food"],
+      "bn": ["আহার", "ভোজ"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 916,
+    "word": {
+      "en": "Impulse",
+      "bn": "আবেগ"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A sudden strong and unreflective urge or desire to act."
+      },
+      {
+        "lang": "bn",
+        "text": "কাজ করার জন্য একটি হঠাৎ শক্তিশালী এবং অবিবেচনাপূর্ণ তাগিদ বা ইচ্ছা।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He bought the car on an impulse."
+      },
+      {
+        "lang": "bn",
+        "text": "সে আবেগের বশে গাড়িটি কিনেছিল।"
+      }
+    ],
+    "synonyms": {
+      "en": ["urge", "instinct", "drive", "whim"],
+      "bn": ["তাগিদ", "প্রেরণা", "খেয়াল"]
+    },
+    "antonyms": {
+      "en": ["forethought", "planning"],
+      "bn": ["পূর্বচিন্তা", "পরিকল্পনা"]
+    }
+  },
+  {
+    "id": 917,
+    "word": {
+      "en": "Available",
+      "bn": "উপলব্ধ"
+    },
+    "parts_of_speech": ["adjective"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Able to be used or obtained; at someone's disposal."
+      },
+      {
+        "lang": "bn",
+        "text": "ব্যবহার বা প্রাপ্ত করা যায় এমন; কারও হাতে।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The book is available in stores now."
+      },
+      {
+        "lang": "bn",
+        "text": "বইটি এখন দোকানে উপলব্ধ।"
+      }
+    ],
+    "synonyms": {
+      "en": ["obtainable", "accessible", "on hand"],
+      "bn": ["প্রাপ্তিসাধ্য", "সহজলভ্য"]
+    },
+    "antonyms": {
+      "en": ["unavailable", "inaccessible"],
+      "bn": ["অনুপলব্ধ", "দুর্লভ"]
+    }
+  },
+  {
+    "id": 918,
+    "word": {
+      "en": "Resumed",
+      "bn": "পুনরায় শুরু হয়েছিল"
+    },
+    "parts_of_speech": ["verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Began again or continued after a pause or interruption."
+      },
+      {
+        "lang": "bn",
+        "text": "একটি বিরতি বা বাধার পরে আবার শুরু হয়েছিল বা চলতে শুরু করেছিল।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The meeting resumed after lunch."
+      },
+      {
+        "lang": "bn",
+        "text": "মধ্যাহ্নভোজের পর সভা পুনরায় শুরু হয়েছিল।"
+      }
+    ],
+    "synonyms": {
+      "en": ["restarted", "continued", "recommenced"],
+      "bn": ["পুনরায় চালু হয়েছিল", "আবার শুরু হয়েছিল"]
+    },
+    "antonyms": {
+      "en": ["paused", "stopped"],
+      "bn": ["থেমে গিয়েছিল", "বন্ধ হয়েছিল"]
+    }
+  },
+  {
+    "id": 919,
+    "word": {
+      "en": "Writers",
+      "bn": "লেখক"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A person who has written a particular text."
+      },
+      {
+        "lang": "bn",
+        "text": "একজন ব্যক্তি যিনি একটি নির্দিষ্ট পাঠ্য লিখেছেন।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "Many writers attended the book fair."
+      },
+      {
+        "lang": "bn",
+        "text": "অনেক লেখক বইমেলায় যোগ দিয়েছিলেন।"
+      }
+    ],
+    "synonyms": {
+      "en": ["authors", "scribes", "novelists"],
+      "bn": ["গ্রন্থকার", "ঔপন্যাসিক"]
+    },
+    "antonyms": {
+      "en": ["readers"],
+      "bn": ["পাঠক"]
+    }
+  },
+  {
+    "id": 920,
+    "word": {
+      "en": "Conviction",
+      "bn": "দৃঢ় বিশ্বাস"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A firmly held belief or opinion."
+      },
+      {
+        "lang": "bn",
+        "text": "একটি দৃঢ়ভাবে ধারণ করা বিশ্বাস বা মতামত।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He spoke with great conviction."
+      },
+      {
+        "lang": "bn",
+        "text": "তিনি গভীর দৃঢ় বিশ্বাসের সাথে কথা বলেছিলেন।"
+      }
+    ],
+    "synonyms": {
+      "en": ["belief", "opinion", "view", "certainty"],
+      "bn": ["বিশ্বাস", "মতামত", "প্রত্যয়"]
+    },
+    "antonyms": {
+      "en": ["doubt", "uncertainty"],
+      "bn": ["সন্দেহ", "অনিশ্চয়তা"]
+    }
+  },
+  {
+    "id": 921,
+    "word": {
+      "en": "Declare",
+      "bn": "ঘোষণা করা"
+    },
+    "parts_of_speech": ["verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Say something in a solemn and emphatic manner."
+      },
+      {
+        "lang": "bn",
+        "text": "গাম্ভীর্যপূর্ণ এবং জোরদারভাবে কিছু বলা।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The country declared independence."
+      },
+      {
+        "lang": "bn",
+        "text": "দেশটি স্বাধীনতা ঘোষণা করেছে।"
+      }
+    ],
+    "synonyms": {
+      "en": ["proclaim", "announce", "state", "assert"],
+      "bn": ["প্রকাশ করা", "বলা", "দাবি করা"]
+    },
+    "antonyms": {
+      "en": ["deny", "conceal"],
+      "bn": ["অস্বীকার করা", "গোপন করা"]
+    }
+  },
+  {
+    "id": 922,
+    "word": {
+      "en": "Flame",
+      "bn": "শিখা"
+    },
+    "parts_of_speech": ["noun", "verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A hot glowing body of ignited gas that is generated by something on fire."
+      },
+      {
+        "lang": "bn",
+        "text": "আগুনে জ্বলে ওঠা কোনো কিছু দ্বারা উৎপন্ন প্রজ্বলিত গ্যাসের একটি গরম উজ্জ্বল অংশ।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The flame of the candle flickered."
+      },
+      {
+        "lang": "bn",
+        "text": "মোমবাতির শিখা কাঁপছিল।"
+      }
+    ],
+    "synonyms": {
+      "en": ["fire", "blaze", "flare"],
+      "bn": ["আগুন", "জ্বালা"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 923,
+    "word": {
+      "en": "Russia",
+      "bn": "রাশিয়া"
+    },
+    "parts_of_speech": ["proper noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A transcontinental country spanning Eastern Europe and Northern Asia."
+      },
+      {
+        "lang": "bn",
+        "text": "পূর্ব ইউরোপ এবং উত্তর এশিয়া জুড়ে বিস্তৃত একটি মহাদেশীয় দেশ।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "Moscow is the capital of Russia."
+      },
+      {
+        "lang": "bn",
+        "text": "মস্কো রাশিয়ার রাজধানী।"
+      }
+    ],
+    "synonyms": {
+      "en": [],
+      "bn": ["রুশ"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 924,
+    "word": {
+      "en": "Helen",
+      "bn": "হেলেন"
+    },
+    "parts_of_speech": ["proper noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A female given name."
+      },
+      {
+        "lang": "bn",
+        "text": "একটি মহিলা বাচক নাম।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "Helen Keller was an American author and activist."
+      },
+      {
+        "lang": "bn",
+        "text": "হেলেন কেলার একজন আমেরিকান লেখিকা এবং কর্মী ছিলেন।"
+      }
+    ],
+    "synonyms": {
+      "en": [],
+      "bn": []
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 925,
+    "word": {
+      "en": "Port",
+      "bn": "বন্দর"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A town or city with a harbor where ships load and unload, especially one where customs officers are stationed."
+      },
+      {
+        "lang": "bn",
+        "text": "একটি বন্দর সহ একটি শহর যেখানে জাহাজ মালামাল বোঝাই এবং খালাস করে, বিশেষ করে যেখানে শুল্ক কর্মকর্তারা নিযুক্ত থাকে।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The ship arrived at the port."
+      },
+      {
+        "lang": "bn",
+        "text": "জাহাজটি বন্দরে এসে পৌঁছেছে।"
+      }
+    ],
+    "synonyms": {
+      "en": ["harbor", "haven", "seaport"],
+      "bn": ["পোতাশ্রয়", "সমুদ্রবন্দর"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 926,
+    "word": {
+      "en": "Ideal",
+      "bn": "আদর্শ"
+    },
+    "parts_of_speech": ["adjective", "noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Satisfying one's conception of what is perfect; most suitable."
+      },
+      {
+        "lang": "bn",
+        "text": "যা নিখুঁত সে সম্পর্কে কারও ধারণাকে সন্তুষ্ট করে; সবচেয়ে উপযুক্ত।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "This is an ideal location for a picnic."
+      },
+      {
+        "lang": "bn",
+        "text": "এটি পিকনিকের জন্য একটি আদর্শ স্থান।"
+      }
+    ],
+    "synonyms": {
+      "en": ["perfect", "best", "model", "exemplary"],
+      "bn": ["নিখুঁত", "সেরা", "অনুকরণীয়"]
+    },
+    "antonyms": {
+      "en": ["imperfect", "flawed"],
+      "bn": ["ত্রুটিপূর্ণ", "অপূর্ণ"]
+    }
+  },
+  {
+    "id": 927,
+    "word": {
+      "en": "Jim",
+      "bn": "জিম"
+    },
+    "parts_of_speech": ["proper noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A common diminutive of the male given name James."
+      },
+      {
+        "lang": "bn",
+        "text": "পুরুষবাচক নাম 'জেমস'-এর একটি সাধারণ সংক্ষিপ্ত রূপ।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "His name is Jim."
+      },
+      {
+        "lang": "bn",
+        "text": "তার নাম জিম।"
+      }
+    ],
+    "synonyms": {
+      "en": [],
+      "bn": []
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 928,
+    "word": {
+      "en": "Princess",
+      "bn": "রাজকুমারী"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "The daughter of a monarch."
+      },
+      {
+        "lang": "bn",
+        "text": "একজন শাসকের কন্যা।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The princess wore a beautiful gown."
+      },
+      {
+        "lang": "bn",
+        "text": "রাজকুমারী একটি সুন্দর গাউন পরেছিলেন।"
+      }
+    ],
+    "synonyms": {
+      "en": ["royalty"],
+      "bn": ["রাজকন্যা"]
+    },
+    "antonyms": {
+      "en": ["prince"],
+      "bn": ["রাজকুমার"]
+    }
+  },
+  {
+    "id": 929,
+    "word": {
+      "en": "Union",
+      "bn": "সংঘ"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "The action or fact of joining or being joined, especially in a political context."
+      },
+      {
+        "lang": "bn",
+        "text": "যোগদান বা যুক্ত হওয়ার ক্রিয়া বা ঘটনা, বিশেষ করে রাজনৈতিক প্রেক্ষাপটে।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The workers formed a trade union."
+      },
+      {
+        "lang": "bn",
+        "text": "শ্রমিকরা একটি ট্রেড ইউনিয়ন গঠন করেছে।"
+      }
+    ],
+    "synonyms": {
+      "en": ["alliance", "association", "federation", "merger"],
+      "bn": ["জোট", "সমিতি", "ফেডারেশন"]
+    },
+    "antonyms": {
+      "en": ["separation", "division"],
+      "bn": ["বিচ্ছেদ", "বিভাজন"]
+    }
+  },
+  {
+    "id": 930,
+    "word": {
+      "en": "Possible",
+      "bn": "সম্ভব"
+    },
+    "parts_of_speech": ["adjective"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Able to be done; within the power or capacity of someone or something."
+      },
+      {
+        "lang": "bn",
+        "text": "করা যায় এমন; কারও বা কিছুর ক্ষমতা বা সামর্থ্যের মধ্যে।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "Is it possible to finish the work today?"
+      },
+      {
+        "lang": "bn",
+        "text": "আজ কাজটি শেষ করা কি সম্ভব?"
+      }
+    ],
+    "synonyms": {
+      "en": ["feasible", "achievable", "attainable", "viable"],
+      "bn": ["সম্ভাব্য", "সাধনযোগ্য", "অর্জনযোগ্য"]
+    },
+    "antonyms": {
+      "en": ["impossible", "unlikely"],
+      "bn": ["অসম্ভব", "অসম্ভাব্য"]
+    }
+  },
+  {
+    "id": 931,
+    "word": {
+      "en": "Haste",
+      "bn": "তাড়াহুড়ো"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Excessive speed or urgency of movement or action; hurry."
+      },
+      {
+        "lang": "bn",
+        "text": "অতিরিক্ত গতি বা চলাফেরা বা কাজের তাগিদ; তাড়াহুড়া।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He left in great haste."
+      },
+      {
+        "lang": "bn",
+        "text": "তিনি খুব তাড়াহুড়ো করে চলে গেলেন।"
+      }
+    ],
+    "synonyms": {
+      "en": ["speed", "hurry", "rush", "swiftness"],
+      "bn": ["দ্রুততা", "ত্বরা", "ব্যস্ততা"]
+    },
+    "antonyms": {
+      "en": ["slowness", "delay"],
+      "bn": ["ধীরগতি", "বিলম্ব"]
+    }
+  },
+  {
+    "id": 932,
+    "word": {
+      "en": "Route",
+      "bn": "পথ"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A way or course taken in getting from a starting point to a destination."
+      },
+      {
+        "lang": "bn",
+        "text": "একটি শুরু বিন্দু থেকে একটি গন্তব্যে যাওয়ার জন্য নেওয়া একটি পথ বা কোর্স।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "Which is the shortest route to the station?"
+      },
+      {
+        "lang": "bn",
+        "text": "স্টেশনে যাওয়ার সবচেয়ে ছোট পথ কোনটি?"
+      }
+    ],
+    "synonyms": {
+      "en": ["way", "course", "path", "direction"],
+      "bn": ["রাস্তা", "সড়ক", "দিক"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 933,
+    "word": {
+      "en": "Dread",
+      "bn": "ভয়"
+    },
+    "parts_of_speech": ["noun", "verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Anticipate with great apprehension or fear."
+      },
+      {
+        "lang": "bn",
+        "text": "প্রচণ্ড আশঙ্কা বা ভয়ের সাথে প্রত্যাশা করা।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He was filled with dread at the thought of the exam."
+      },
+      {
+        "lang": "bn",
+        "text": "পরীক্ষার কথা ভেবে সে ভয়ে ভরে গিয়েছিল।"
+      }
+    ],
+    "synonyms": {
+      "en": ["fear", "terror", "horror", "anxiety"],
+      "bn": ["আতঙ্ক", "ভীতি", "উদ্বেগ"]
+    },
+    "antonyms": {
+      "en": ["courage", "confidence"],
+      "bn": ["সাহস", "আত্মবিশ্বাস"]
+    }
+  },
+  {
+    "id": 934,
+    "word": {
+      "en": "Requires",
+      "bn": "প্রয়োজন"
+    },
+    "parts_of_speech": ["verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Needs for a particular purpose."
+      },
+      {
+        "lang": "bn",
+        "text": "একটি নির্দিষ্ট উদ্দেশ্যে প্রয়োজন।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The job requires a lot of patience."
+      },
+      {
+        "lang": "bn",
+        "text": "কাজটির জন্য অনেক ধৈর্যের প্রয়োজন।"
+      }
+    ],
+    "synonyms": {
+      "en": ["needs", "demands", "necessitates"],
+      "bn": ["চায়", "দাবি করে"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 935,
+    "word": {
+      "en": "Stayed",
+      "bn": "থেকেছিল"
+    },
+    "parts_of_speech": ["verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Remained in the same place."
+      },
+      {
+        "lang": "bn",
+        "text": "একই জায়গায় ছিল।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "We stayed at a hotel for a week."
+      },
+      {
+        "lang": "bn",
+        "text": "আমরা এক সপ্তাহ একটি হোটেলে ছিলাম।"
+      }
+    ],
+    "synonyms": {
+      "en": ["remained", "continued", "lingered"],
+      "bn": ["অবস্থান করেছিল", "চালিয়ে গিয়েছিল"]
+    },
+    "antonyms": {
+      "en": ["left", "departed"],
+      "bn": ["চলে গিয়েছিল", "প্রস্থান করেছিল"]
+    }
+  },
+  {
+    "id": 936,
+    "word": {
+      "en": "Alexander",
+      "bn": "আলেকজান্ডার"
+    },
+    "parts_of_speech": ["proper noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A male given name. Also, Alexander the Great, a king of the ancient Greek kingdom of Macedon."
+      },
+      {
+        "lang": "bn",
+        "text": "একটি পুরুষবাচক নাম। এছাড়াও, আলেকজান্ডার দ্য গ্রেট, প্রাচীন গ্রীক রাজ্য ম্যাসিডোনের একজন রাজা।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "Alexander Graham Bell invented the telephone."
+      },
+      {
+        "lang": "bn",
+        "text": "আলেকজান্ডার গ্রাহাম বেল টেলিফোন আবিষ্কার করেন।"
+      }
+    ],
+    "synonyms": {
+      "en": [],
+      "bn": []
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 937,
+    "word": {
+      "en": "Bishop",
+      "bn": "বিশপ"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A senior member of the Christian clergy, typically in charge of a diocese and empowered to confer holy orders."
+      },
+      {
+        "lang": "bn",
+        "text": "খ্রিস্টান যাজকত্বের একজন ঊর্ধ্বতন সদস্য, সাধারণত একটি ডায়োসিসের দায়িত্বে এবং পবিত্র আদেশ প্রদানের ক্ষমতাপ্রাপ্ত।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The bishop delivered a sermon."
+      },
+      {
+        "lang": "bn",
+        "text": "বিশপ একটি ধর্মোপদেশ দিয়েছিলেন।"
+      }
+    ],
+    "synonyms": {
+      "en": ["prelate", "pontiff"],
+      "bn": ["ধর্মযাজক"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 938,
+    "word": {
+      "en": "Bell",
+      "bn": "ঘন্টা"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A hollow metal object, typically in the shape of a deep inverted cup widening at the lip, that sounds a clear musical note when struck, typically by means of a clapper inside."
+      },
+      {
+        "lang": "bn",
+        "text": "একটি ফাঁপা ধাতব বস্তু, সাধারণত একটি গভীর উল্টানো কাপের আকারে যা ঠোঁটের দিকে চওড়া হয়, যা আঘাত করলে একটি স্পষ্ট সুরেলা নোট শোনায়, সাধারণত ভিতরে একটি ক্ল্যাপারের মাধ্যমে।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The school bell is ringing."
+      },
+      {
+        "lang": "bn",
+        "text": "স্কুলের ঘন্টা বাজছে।"
+      }
+    ],
+    "synonyms": {
+      "en": ["chime", "gong", "siren"],
+      "bn": ["ঘন্টি"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 939,
+    "word": {
+      "en": "Clever",
+      "bn": "চালাক"
+    },
+    "parts_of_speech": ["adjective"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Quick to understand, learn, and devise or apply ideas; intelligent."
+      },
+      {
+        "lang": "bn",
+        "text": "দ্রুত বোঝা, শেখা এবং ধারণা তৈরি বা প্রয়োগ করা; বুদ্ধিমান।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "She is a clever student."
+      },
+      {
+        "lang": "bn",
+        "text": "সে একজন চালাক ছাত্রী।"
+      }
+    ],
+    "synonyms": {
+      "en": ["intelligent", "bright", "smart", "cunning"],
+      "bn": ["বুদ্ধিমান", "মেধাবী", "চতুর"]
+    },
+    "antonyms": {
+      "en": ["stupid", "foolish", "dull"],
+      "bn": ["বোকা", "নির্বোধ", "নীরস"]
+    }
+  },
+  {
+    "id": 940,
+    "word": {
+      "en": "Flew",
+      "bn": "উড়েছিল"
+    },
+    "parts_of_speech": ["verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Past tense of fly; moved through the air using wings."
+      },
+      {
+        "lang": "bn",
+        "text": "'fly' বা উড়া-এর অতীত রূপ; ডানা ব্যবহার করে বাতাসের মধ্য দিয়ে চলেছিল।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The bird flew away."
+      },
+      {
+        "lang": "bn",
+        "text": "পাখিটি উড়ে গিয়েছিল।"
+      }
+    ],
+    "synonyms": {
+      "en": ["soared", "winged", "glided"],
+      "bn": ["উড়ে গিয়েছিল"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 941,
+    "word": {
+      "en": "Recovered",
+      "bn": "সুস্থ হয়ে উঠেছিল"
+    },
+    "parts_of_speech": ["verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Returned to a normal state of health, mind, or strength."
+      },
+      {
+        "lang": "bn",
+        "text": "স্বাস্থ্য, মন বা শক্তির একটি স্বাভাবিক অবস্থায় ফিরে এসেছিল।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He has recovered from his illness."
+      },
+      {
+        "lang": "bn",
+        "text": "সে তার অসুস্থতা থেকে সুস্থ হয়ে উঠেছে।"
+      }
+    ],
+    "synonyms": {
+      "en": ["got better", "healed", "recuperated", "retrieved"],
+      "bn": ["আরোগ্য লাভ করেছিল", "উদ্ধার করেছিল"]
+    },
+    "antonyms": {
+      "en": ["worsened", "declined"],
+      "bn": ["খারাপ হয়েছিল"]
+    }
+  },
+  {
+    "id": 942,
+    "word": {
+      "en": "Decision",
+      "bn": "সিদ্ধান্ত"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A conclusion or resolution reached after consideration."
+      },
+      {
+        "lang": "bn",
+        "text": "বিবেচনার পরে পৌঁছানো একটি উপসংহার বা সমাধান।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "It was a difficult decision to make."
+      },
+      {
+        "lang": "bn",
+        "text": "এটি একটি কঠিন সিদ্ধান্ত ছিল।"
+      }
+    ],
+    "synonyms": {
+      "en": ["resolution", "judgment", "ruling", "conclusion"],
+      "bn": ["সংকল্প", "বিচার", "উপসংহার"]
+    },
+    "antonyms": {
+      "en": ["indecision", "hesitation"],
+      "bn": ["দ্বিধা", "অনিশ্চয়তা"]
+    }
+  },
+  {
+    "id": 943,
+    "word": {
+      "en": "Aspect",
+      "bn": "দিক"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A particular part or feature of something."
+      },
+      {
+        "lang": "bn",
+        "text": "কোনো কিছুর একটি বিশেষ অংশ বা বৈশিষ্ট্য।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "We must consider every aspect of the problem."
+      },
+      {
+        "lang": "bn",
+        "text": "আমাদের সমস্যার প্রতিটি দিক বিবেচনা করতে হবে।"
+      }
+    ],
+    "synonyms": {
+      "en": ["feature", "facet", "side", "characteristic"],
+      "bn": ["বৈশিষ্ট্য", "অংশ", "স্বরূপ"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 944,
+    "word": {
+      "en": "Western",
+      "bn": "পশ্চিমা"
+    },
+    "parts_of_speech": ["adjective", "noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Situated in the west, or directed toward or facing the west."
+      },
+      {
+        "lang": "bn",
+        "text": "পশ্চিমে অবস্থিত, বা পশ্চিম দিকে নির্দেশিত বা মুখ করা।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He loves watching western movies."
+      },
+      {
+        "lang": "bn",
+        "text": "সে পশ্চিমা সিনেমা দেখতে ভালোবাসে।"
+      }
+    ],
+    "synonyms": {
+      "en": ["occidental"],
+      "bn": ["পাশ্চাত্য"]
+    },
+    "antonyms": {
+      "en": ["eastern", "oriental"],
+      "bn": ["পূর্বাঞ্চলীয়"]
+    }
+  },
+  {
+    "id": 945,
+    "word": {
+      "en": "Bible",
+      "bn": "বাইবেল"
+    },
+    "parts_of_speech": ["proper noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "The Christian scriptures, consisting of the Old and New Testaments."
+      },
+      {
+        "lang": "bn",
+        "text": "খ্রিস্টান ধর্মগ্রন্থ, যা ওল্ড এবং নিউ টেস্টামেন্ট নিয়ে গঠিত।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He reads the Bible every day."
+      },
+      {
+        "lang": "bn",
+        "text": "তিনি প্রতিদিন বাইবেল পড়েন।"
+      }
+    ],
+    "synonyms": {
+      "en": ["scripture", "gospel"],
+      "bn": ["ধর্মগ্রন্থ"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 946,
+    "word": {
+      "en": "Insisted",
+      "bn": "জোর দিয়েছিল"
+    },
+    "parts_of_speech": ["verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Demanded something forcefully, not accepting refusal."
+      },
+      {
+        "lang": "bn",
+        "text": "জোর করে কিছু দাবি করেছিল, অস্বীকৃতি গ্রহণ না করে।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "She insisted on paying for the meal."
+      },
+      {
+        "lang": "bn",
+        "text": "সে খাবারের বিল দেওয়ার জন্য জোর দিয়েছিল।"
+      }
+    ],
+    "synonyms": {
+      "en": ["demanded", "maintained", "asserted"],
+      "bn": ["দাবি করেছিল", "জিদ করেছিল"]
+    },
+    "antonyms": {
+      "en": ["waived", "yielded"],
+      "bn": ["ছেড়ে দিয়েছিল"]
+    }
+  },
+  {
+    "id": 947,
+    "word": {
+      "en": "Afterward",
+      "bn": "পরে"
+    },
+    "parts_of_speech": ["adverb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "At a later or future time; subsequently."
+      },
+      {
+        "lang": "bn",
+        "text": "একটি পরবর্তী বা ভবিষ্যৎ সময়ে; পরবর্তীতে।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "Let's go to the cinema and have dinner afterward."
+      },
+      {
+        "lang": "bn",
+        "text": "চলো সিনেমা দেখতে যাই এবং পরে রাতের খাবার খাই।"
+      }
+    ],
+    "synonyms": {
+      "en": ["later", "afterwards", "subsequently"],
+      "bn": ["পরবর্তীতে", "তারপর"]
+    },
+    "antonyms": {
+      "en": ["before", "previously"],
+      "bn": ["আগে", "পূর্বে"]
+    }
+  },
+  {
+    "id": 948,
+    "word": {
+      "en": "Exist",
+      "bn": "অস্তিত্ব থাকা"
+    },
+    "parts_of_speech": ["verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Have objective reality or being."
+      },
+      {
+        "lang": "bn",
+        "text": "বাস্তব অস্তিত্ব বা সত্তা থাকা।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "Do ghosts exist?"
+      },
+      {
+        "lang": "bn",
+        "text": "ভূতের কি অস্তিত্ব আছে?"
+      }
+    ],
+    "synonyms": {
+      "en": ["be", "live", "survive"],
+      "bn": ["থাকা", "বেঁচে থাকা"]
+    },
+    "antonyms": {
+      "en": ["perish", "die"],
+      "bn": ["বিলুপ্ত হওয়া", "মারা যাওয়া"]
+    }
+  },
+  {
+    "id": 949,
+    "word": {
+      "en": "Threatened",
+      "bn": "হুমকি দিয়েছিল"
+    },
+    "parts_of_speech": ["verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Stated one's intention to take hostile action against someone in retribution for something done or not done."
+      },
+      {
+        "lang": "bn",
+        "text": "কিছু করা বা না করার প্রতিশোধ হিসাবে কারও বিরুদ্ধে প্রতিকূল ব্যবস্থা নেওয়ার নিজের উদ্দেশ্য বলেছিল।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He threatened to call the police."
+      },
+      {
+        "lang": "bn",
+        "text": "সে পুলিশ ডাকার হুমকি দিয়েছিল।"
+      }
+    ],
+    "synonyms": {
+      "en": ["menaced", "intimidated", "warned"],
+      "bn": ["ভয় দেখিয়েছিল", "সতর্ক করেছিল"]
+    },
+    "antonyms": {
+      "en": ["reassured"],
+      "bn": ["আশ্বাস দিয়েছিল"]
+    }
+  },
+  {
+    "id": 950,
+    "word": {
+      "en": "Silk",
+      "bn": "রেশম"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A fine, strong, soft, lustrous fiber produced by silkworms in making cocoons and collected to make thread and fabric."
+      },
+      {
+        "lang": "bn",
+        "text": "গুটি তৈরি করার সময় রেশমপোকা দ্বারা উৎপাদিত একটি সূক্ষ্ম, শক্তিশালী, নরম, উজ্জ্বল ফাইবার যা সুতা এবং কাপড় তৈরির জন্য সংগ্রহ করা হয়।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The dress was made of pure silk."
+      },
+      {
+        "lang": "bn",
+        "text": "পোশাকটি খাঁটি রেশম দিয়ে তৈরি ছিল।"
+      }
+    ],
+    "synonyms": {
+      "en": [],
+      "bn": ["পাট"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 951,
+    "word": {
+      "en": "Separated",
+      "bn": "পৃথক"
+    },
+    "parts_of_speech": ["adjective", "verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Caused to be apart; divided."
+      },
+      {
+        "lang": "bn",
+        "text": "আলাদা হতে বাধ্য করা; বিভক্ত।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "They have separated after five years of marriage."
+      },
+      {
+        "lang": "bn",
+        "text": "বিয়ের পাঁচ বছর পর তারা পৃথক হয়ে গেছে।"
+      }
+    ],
+    "synonyms": {
+      "en": ["divided", "disconnected", "detached"],
+      "bn": ["বিভক্ত", "বিচ্ছিন্ন"]
+    },
+    "antonyms": {
+      "en": ["joined", "united", "connected"],
+      "bn": ["যুক্ত", "একত্রিত", "সংযুক্ত"]
+    }
+  },
+  {
+    "id": 952,
+    "word": {
+      "en": "Northern",
+      "bn": "উত্তরাঞ্চলীয়"
+    },
+    "parts_of_speech": ["adjective"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Situated in the north, or directed toward or facing the north."
+      },
+      {
+        "lang": "bn",
+        "text": "উত্তরে অবস্থিত, বা উত্তর দিকে নির্দেশিত বা মুখ করা।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "We visited the northern part of the country."
+      },
+      {
+        "lang": "bn",
+        "text": "আমরা দেশের উত্তরাঞ্চল পরিদর্শন করেছি।"
+      }
+    ],
+    "synonyms": {
+      "en": ["northerly", "boreal"],
+      "bn": ["উত্তুরে"]
+    },
+    "antonyms": {
+      "en": ["southern"],
+      "bn": ["দক্ষিণাঞ্চলীয়"]
+    }
+  },
+  {
+    "id": 953,
+    "word": {
+      "en": "Descended",
+      "bn": "নেমে এসেছিল"
+    },
+    "parts_of_speech": ["verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Moved or fell downward."
+      },
+      {
+        "lang": "bn",
+        "text": "নীচের দিকে চলেছিল বা পড়েছিল।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The plane descended to a lower altitude."
+      },
+      {
+        "lang": "bn",
+        "text": "বিমানটি একটি নিম্ন উচ্চতায় নেমে এসেছিল।"
+      }
+    ],
+    "synonyms": {
+      "en": ["went down", "came down", "dropped"],
+      "bn": ["অবরোহণ করেছিল", "পড়েছিল"]
+    },
+    "antonyms": {
+      "en": ["ascended", "climbed"],
+      "bn": ["উঠেছিল", "আরোহণ করেছিল"]
+    }
+  },
+  {
+    "id": 954,
+    "word": {
+      "en": "Supported",
+      "bn": "সমর্থিত"
+    },
+    "parts_of_speech": ["verb", "adjective"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Bore all or part of the weight of; held up."
+      },
+      {
+        "lang": "bn",
+        "text": "সব বা আংশিক ওজন বহন করা; ধরে রাখা।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He supported the new policy."
+      },
+      {
+        "lang": "bn",
+        "text": "তিনি নতুন নীতিটিকে সমর্থন করেছিলেন।"
+      }
+    ],
+    "synonyms": {
+      "en": ["held up", "braced", "endorsed"],
+      "bn": ["ধরে রাখা", "অনুমোদন করা"]
+    },
+    "antonyms": {
+      "en": ["opposed"],
+      "bn": ["বিরোধী"]
+    }
+  },
+  {
+    "id": 955,
+    "word": {
+      "en": "Leaned",
+      "bn": "হেলান দিয়েছিল"
+    },
+    "parts_of_speech": ["verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Was in or moved into a sloping position."
+      },
+      {
+        "lang": "bn",
+        "text": "একটি ঢালু অবস্থানে ছিল বা চলে গিয়েছিল।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He leaned against the wall."
+      },
+      {
+        "lang": "bn",
+        "text": "সে দেয়ালে হেলান দিয়েছিল।"
+      }
+    ],
+    "synonyms": {
+      "en": ["inclined", "tilted", "slanted"],
+      "bn": ["ঝুঁকেছিল", "কাত হয়েছিল"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 956,
+    "word": {
+      "en": "Remarks",
+      "bn": "মন্তব্য"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A written or spoken comment."
+      },
+      {
+        "lang": "bn",
+        "text": "একটি লিখিত বা কথ্য মন্তব্য।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He made some interesting remarks."
+      },
+      {
+        "lang": "bn",
+        "text": "তিনি কিছু আকর্ষণীয় মন্তব্য করেছিলেন।"
+      }
+    ],
+    "synonyms": {
+      "en": ["comments", "statements", "observations"],
+      "bn": ["উক্তি", "মতামত", "পর্যবেক্ষণ"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 957,
+    "word": {
+      "en": "Joe",
+      "bn": "জো"
+    },
+    "parts_of_speech": ["proper noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A common diminutive of the male given name Joseph."
+      },
+      {
+        "lang": "bn",
+        "text": "পুরুষবাচক নাম 'জোসেফ'-এর একটি সাধারণ সংক্ষিপ্ত রূপ।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "His name is Joe."
+      },
+      {
+        "lang": "bn",
+        "text": "তার নাম জো।"
+      }
+    ],
+    "synonyms": {
+      "en": [],
+      "bn": []
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 958,
+    "word": {
+      "en": "Accounts",
+      "bn": "হিসাব"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A record or statement of financial expenditure and receipts."
+      },
+      {
+        "lang": "bn",
+        "text": "আর্থিক ব্যয় এবং প্রাপ্তির একটি রেকর্ড বা বিবরণ।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The company's accounts are audited annually."
+      },
+      {
+        "lang": "bn",
+        "text": "কোম্পানির হিসাব বার্ষিকভাবে নিরীক্ষা করা হয়।"
+      }
+    ],
+    "synonyms": {
+      "en": ["records", "ledgers", "reports", "narratives"],
+      "bn": ["রেকর্ড", "বিবরণ", "কাহিনী"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 959,
+    "word": {
+      "en": "Eleven",
+      "bn": "এগারো"
+    },
+    "parts_of_speech": ["number"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Equivalent to the sum of ten and one; one more than ten; 11."
+      },
+      {
+        "lang": "bn",
+        "text": "দশ এবং একের যোগফলের সমান; দশের চেয়ে এক বেশি; ১১।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "There are eleven players in a cricket team."
+      },
+      {
+        "lang": "bn",
+        "text": "একটি ক্রিকেট দলে এগারো জন খেলোয়াড় থাকে।"
+      }
+    ],
+    "synonyms": {
+      "en": [],
+      "bn": ["একাদশ"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 960,
+    "word": {
+      "en": "Exposed",
+      "bn": "উন্মুক্ত"
+    },
+    "parts_of_speech": ["adjective", "verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Made visible by uncovering."
+      },
+      {
+        "lang": "bn",
+        "text": "অনাবৃত করে দৃশ্যমান করা।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The secret was finally exposed."
+      },
+      {
+        "lang": "bn",
+        "text": "গোপন রহস্যটি অবশেষে উন্মোচিত হয়েছিল।"
+      }
+    ],
+    "synonyms": {
+      "en": ["revealed", "uncovered", "vulnerable"],
+      "bn": ["প্রকাশিত", "অনাবৃত", "অরক্ষিত"]
+    },
+    "antonyms": {
+      "en": ["hidden", "covered", "concealed"],
+      "bn": ["লুকানো", "আবৃত", "গোপন"]
+    }
+  },
+  {
+    "id": 961,
+    "word": {
+      "en": "Owing",
+      "bn": "ঋণী"
+    },
+    "parts_of_speech": ["adjective"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "(Of money) yet to be paid."
+      },
+      {
+        "lang": "bn",
+        "text": "(টাকা) যা এখনও পরিশোধ করা হয়নি।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The amount owing is $100."
+      },
+      {
+        "lang": "bn",
+        "text": "প্রাপ্য পরিমাণ হলো ১০০ ডলার।"
+      }
+    ],
+    "synonyms": {
+      "en": ["due", "unpaid", "outstanding"],
+      "bn": ["বকেয়া", "অপরিশোধিত"]
+    },
+    "antonyms": {
+      "en": ["paid"],
+      "bn": ["পরিশোধিত"]
+    }
+  },
+  {
+    "id": 962,
+    "word": {
+      "en": "Stern",
+      "bn": "কঠোর"
+    },
+    "parts_of_speech": ["adjective", "noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "(Of a person or their manner) serious and unrelenting, especially in the assertion of authority and exercise of discipline."
+      },
+      {
+        "lang": "bn",
+        "text": "(একজন ব্যক্তি বা তার আচরণের) গুরুতর এবং অবিচল, বিশেষ করে কর্তৃত্বের দাবি এবং শৃঙ্খলা প্রয়োগের ক্ষেত্রে।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He gave me a stern look."
+      },
+      {
+        "lang": "bn",
+        "text": "সে আমার দিকে একটি কঠোর দৃষ্টিতে তাকাল।"
+      }
+    ],
+    "synonyms": {
+      "en": ["strict", "severe", "harsh", "serious"],
+      "bn": ["কড়া", "গুরুতর", "নিষ্ঠুর"]
+    },
+    "antonyms": {
+      "en": ["lenient", "mild", "gentle"],
+      "bn": ["নরম", "কোমল", "দয়ালু"]
+    }
+  },
+  {
+    "id": 963,
+    "word": {
+      "en": "Vote",
+      "bn": "ভোট"
+    },
+    "parts_of_speech": ["noun", "verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A formal indication of a choice between two or more candidates or courses of action, expressed typically through a ballot or a show of hands."
+      },
+      {
+        "lang": "bn",
+        "text": "দুই বা ততোধিক প্রার্থী বা কর্মপন্থার মধ্যে পছন্দের একটি আনুষ্ঠানিক ইঙ্গিত, যা সাধারণত ব্যালট বা হাত তোলার মাধ্যমে প্রকাশ করা হয়।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "Every citizen has the right to vote."
+      },
+      {
+        "lang": "bn",
+        "text": "প্রত্যেক নাগরিকের ভোট দেওয়ার অধিকার আছে।"
+      }
+    ],
+    "synonyms": {
+      "en": ["ballot", "poll", "election"],
+      "bn": ["মতদান", "নির্বাচন"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 964,
+    "word": {
+      "en": "Centuries",
+      "bn": "শতাব্দী"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A period of one hundred years."
+      },
+      {
+        "lang": "bn",
+        "text": "একশ বছরের একটি সময়কাল।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The castle was built centuries ago."
+      },
+      {
+        "lang": "bn",
+        "text": "দুর্গটি শতাব্দী আগে নির্মিত হয়েছিল।"
+      }
+    ],
+    "synonyms": {
+      "en": ["eras", "ages"],
+      "bn": ["যুগ"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 965,
+    "word": {
+      "en": "Tied",
+      "bn": "বাঁধা"
+    },
+    "parts_of_speech": ["verb", "adjective"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Attached or fastened with a string, cord, or the like."
+      },
+      {
+        "lang": "bn",
+        "text": "একটি দড়ি, সুতা বা অনুরূপ কিছু দিয়ে সংযুক্ত বা বাঁধা।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "His hands were tied behind his back."
+      },
+      {
+        "lang": "bn",
+        "text": "তার হাত পিছনে বাঁধা ছিল।"
+      }
+    ],
+    "synonyms": {
+      "en": ["bound", "fastened", "secured"],
+      "bn": ["আবদ্ধ", "সুরক্ষিত"]
+    },
+    "antonyms": {
+      "en": ["untied", "loose"],
+      "bn": ["খোলা", "আলগা"]
+    }
+  },
+  {
+    "id": 966,
+    "word": {
+      "en": "Saint",
+      "bn": "সন্তু"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A person acknowledged as holy or virtuous and typically regarded as being in heaven after death."
+      },
+      {
+        "lang": "bn",
+        "text": "একজন ব্যক্তি যাকে পবিত্র বা ধার্মিক হিসাবে স্বীকার করা হয় এবং সাধারণত মৃত্যুর পরে স্বর্গে আছে বলে মনে করা হয়।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "Saint Peter was one of the twelve apostles."
+      },
+      {
+        "lang": "bn",
+        "text": "সন্তু পিটার বারো জন প্রেরিতের মধ্যে একজন ছিলেন।"
+      }
+    ],
+    "synonyms": {
+      "en": ["holy person", "martyr"],
+      "bn": ["সাধু", "মহাত্মা"]
+    },
+    "antonyms": {
+      "en": ["sinner"],
+      "bn": ["পাপী"]
+    }
+  },
+  {
+    "id": 967,
+    "word": {
+      "en": "Steady",
+      "bn": "স্থির"
+    },
+    "parts_of_speech": ["adjective", "verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Firmly fixed, supported, or balanced; not shaking or moving."
+      },
+      {
+        "lang": "bn",
+        "text": "দৃঢ়ভাবে স্থির, সমর্থিত বা ভারসাম্যপূর্ণ; কাঁপা বা নড়াচড়া করছে না।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He has a steady job."
+      },
+      {
+        "lang": "bn",
+        "text": "তার একটি স্থায়ী চাকরি আছে।"
+      }
+    ],
+    "synonyms": {
+      "en": ["firm", "stable", "constant", "unwavering"],
+      "bn": ["অটল", "দৃঢ়", "অবিচল"]
+    },
+    "antonyms": {
+      "en": ["unsteady", "shaky", "unstable"],
+      "bn": ["অস্থির", "চঞ্চল"]
+    }
+  },
+  {
+    "id": 968,
+    "word": {
+      "en": "Sorts",
+      "bn": "প্রকার"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A category of things or people with a common feature; a type."
+      },
+      {
+        "lang": "bn",
+        "text": "একটি সাধারণ বৈশিষ্ট্য সহ জিনিস বা মানুষের একটি বিভাগ; একটি ধরণ।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The shop sells all sorts of things."
+      },
+      {
+        "lang": "bn",
+        "text": "দোকানটিতে সব ধরণের জিনিস বিক্রি হয়।"
+      }
+    ],
+    "synonyms": {
+      "en": ["kinds", "types", "varieties"],
+      "bn": ["ধরণ", "রকম"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 969,
+    "word": {
+      "en": "People",
+      "bn": "মানুষ"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Human beings in general or considered collectively."
+      },
+      {
+        "lang": "bn",
+        "text": "সাধারণভাবে বা সম্মিলিতভাবে বিবেচিত মানুষ।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "There are many people in the park."
+      },
+      {
+        "lang": "bn",
+        "text": "পার্কে অনেক মানুষ আছে।"
+      }
+    ],
+    "synonyms": {
+      "en": ["persons", "individuals", "humanity", "public"],
+      "bn": ["জনগণ", "লোক", "মানবজাতি"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 970,
+    "word": {
+      "en": "Falls",
+      "bn": "পড়ে যায়"
+    },
+    "parts_of_speech": ["verb", "noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Moves from a higher to a lower level, typically rapidly and without control."
+      },
+      {
+        "lang": "bn",
+        "text": "একটি উচ্চ স্তর থেকে একটি নিম্ন স্তরে যায়, সাধারণত দ্রুত এবং নিয়ন্ত্রণহীনভাবে।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The rain falls from the sky."
+      },
+      {
+        "lang": "bn",
+        "text": "আকাশ থেকে বৃষ্টি পড়ে।"
+      }
+    ],
+    "synonyms": {
+      "en": ["drops", "descends", "plummets", "waterfalls"],
+      "bn": ["পতিত হয়", "ঝরে পড়ে", "জলপ্রপাত"]
+    },
+    "antonyms": {
+      "en": ["rises", "climbs"],
+      "bn": ["উঠে", "আরোহণ করে"]
+    }
+  },
+  {
+    "id": 971,
+    "word": {
+      "en": "Creating",
+      "bn": "সৃষ্টি করা"
+    },
+    "parts_of_speech": ["verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Bringing (something) into existence."
+      },
+      {
+        "lang": "bn",
+        "text": "(কোনো কিছুকে) অস্তিত্বে আনা।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The artist is creating a new masterpiece."
+      },
+      {
+        "lang": "bn",
+        "text": "শিল্পী একটি নতুন মাস্টারপিস সৃষ্টি করছেন।"
+      }
+    ],
+    "synonyms": {
+      "en": ["making", "producing", "designing", "generating"],
+      "bn": ["তৈরি করা", "উৎপাদন করা", "নকশা করা"]
+    },
+    "antonyms": {
+      "en": ["destroying", "demolishing"],
+      "bn": ["ধ্বংস করা"]
+    }
+  },
+  {
+    "id": 972,
+    "word": {
+      "en": "Rush",
+      "bn": "তাড়াহুড়ো"
+    },
+    "parts_of_speech": ["verb", "noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Move with urgent haste."
+      },
+      {
+        "lang": "bn",
+        "text": "জরুরি তাড়াহুড়ো করে চলা।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "There's no need to rush."
+      },
+      {
+        "lang": "bn",
+        "text": "তাড়াহুড়ো করার কোনো দরকার নেই।"
+      }
+    ],
+    "synonyms": {
+      "en": ["hurry", "dash", "race", "scramble"],
+      "bn": ["দ্রুত ছুটে যাওয়া", "দৌড়"]
+    },
+    "antonyms": {
+      "en": ["dawdle", "stroll"],
+      "bn": ["ধীরে চলা"]
+    }
+  },
+  {
+    "id": 973,
+    "word": {
+      "en": "References",
+      "bn": "উল্লেখ"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "The action of mentioning or alluding to something."
+      },
+      {
+        "lang": "bn",
+        "text": "কোনো কিছু উল্লেখ বা ইঙ্গিত করার কাজ।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The book contains many references to his earlier work."
+      },
+      {
+        "lang": "bn",
+        "text": "বইটিতে তার পূর্ববর্তী কাজের অনেক উল্লেখ রয়েছে।"
+      }
+    ],
+    "synonyms": {
+      "en": ["mentions", "citations", "sources"],
+      "bn": ["উদ্ধৃতি", "সূত্র"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 974,
+    "word": {
+      "en": "Defence",
+      "bn": "প্রতিরক্ষা"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "The action of defending from or resisting attack."
+      },
+      {
+        "lang": "bn",
+        "text": "আক্রমণ থেকে রক্ষা বা প্রতিরোধ করার কাজ।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He spoke in defence of his friend."
+      },
+      {
+        "lang": "bn",
+        "text": "তিনি তার বন্ধুর প্রতিরক্ষায় কথা বলেছেন।"
+      }
+    ],
+    "synonyms": {
+      "en": ["protection", "security", "guard", "justification"],
+      "bn": ["রক্ষা", "সুরক্ষা", "যুক্তি"]
+    },
+    "antonyms": {
+      "en": ["attack", "offense"],
+      "bn": ["আক্রমণ"]
+    }
+  },
+  {
+    "id": 975,
+    "word": {
+      "en": "Discussion",
+      "bn": "আলোচনা"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "The action or process of talking about something in order to reach a decision or to exchange ideas."
+      },
+      {
+        "lang": "bn",
+        "text": "একটি সিদ্ধান্তে পৌঁছানোর বা ধারণা বিনিময়ের জন্য কোনো কিছু সম্পর্কে কথা বলার ক্রিয়া বা প্রক্রিয়া।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "We had a long discussion about our plans."
+      },
+      {
+        "lang": "bn",
+        "text": "আমাদের পরিকল্পনা নিয়ে আমাদের দীর্ঘ আলোচনা হয়েছিল।"
+      }
+    ],
+    "synonyms": {
+      "en": ["conversation", "debate", "dialogue", "talk"],
+      "bn": ["কথোপকথন", "বিতর্ক", "আলাপ"]
+    },
+    "antonyms": {
+      "en": ["silence"],
+      "bn": ["নীরবতা"]
+    }
+  },
+  {
+    "id": 976,
+    "word": {
+      "en": "Collected",
+      "bn": "সংগ্রহ করা"
+    },
+    "parts_of_speech": ["verb", "adjective"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Brought or gathered together (things, typically when scattered or widespread)."
+      },
+      {
+        "lang": "bn",
+        "text": "(সাধারণত বিক্ষিপ্ত বা বিস্তৃত জিনিস) একসাথে আনা বা সংগ্রহ করা।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He collected stamps as a hobby."
+      },
+      {
+        "lang": "bn",
+        "text": "তিনি শখ হিসাবে ডাকটিকিট সংগ্রহ করতেন।"
+      }
+    ],
+    "synonyms": {
+      "en": ["gathered", "assembled", "accumulated", "calm"],
+      "bn": ["একত্রিত করা", "জমা করা", "শান্ত"]
+    },
+    "antonyms": {
+      "en": ["scattered", "dispersed"],
+      "bn": ["ছড়িয়ে দেওয়া"]
+    }
+  },
+  {
+    "id": 977,
+    "word": {
+      "en": "Referred",
+      "bn": "উল্লেখ করা"
+    },
+    "parts_of_speech": ["verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Mentioned or alluded to."
+      },
+      {
+        "lang": "bn",
+        "text": "উল্লেখ বা ইঙ্গিত করা।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He referred to the dictionary for the meaning."
+      },
+      {
+        "lang": "bn",
+        "text": "তিনি অর্থের জন্য অভিধানের উল্লেখ করেছিলেন।"
+      }
+    ],
+    "synonyms": {
+      "en": ["mentioned", "cited", "alluded to"],
+      "bn": ["উদ্ধৃত করা", "ইঙ্গিত করা"]
+    },
+    "antonyms": {
+      "en": ["ignored"],
+      "bn": ["উপেক্ষা করা"]
+    }
+  },
+  {
+    "id": 978,
+    "word": {
+      "en": "Idle",
+      "bn": "অলস"
+    },
+    "parts_of_speech": ["adjective", "verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "(Of a person) avoiding work; lazy."
+      },
+      {
+        "lang": "bn",
+        "text": "(একজন ব্যক্তির) কাজ এড়ানো; অলস।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He spent an idle afternoon watching TV."
+      },
+      {
+        "lang": "bn",
+        "text": "তিনি টিভি দেখে একটি অলস বিকেল কাটিয়েছিলেন।"
+      }
+    ],
+    "synonyms": {
+      "en": ["lazy", "inactive", "unoccupied"],
+      "bn": ["কর্মহীন", "নিষ্ক্রিয়", "অকেজো"]
+    },
+    "antonyms": {
+      "en": ["busy", "active", "working"],
+      "bn": ["ব্যস্ত", "সক্রিয়", "কর্মরত"]
+    }
+  },
+  {
+    "id": 979,
+    "word": {
+      "en": "Yield",
+      "bn": "উৎপাদন করা"
+    },
+    "parts_of_speech": ["verb", "noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Produce or provide (a natural, agricultural, or industrial product)."
+      },
+      {
+        "lang": "bn",
+        "text": "উৎপাদন বা সরবরাহ করা (একটি প্রাকৃতিক, কৃষি বা শিল্প পণ্য)।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The land yields a good crop."
+      },
+      {
+        "lang": "bn",
+        "text": "জমিটি একটি ভালো ফসল উৎপাদন করে।"
+      }
+    ],
+    "synonyms": {
+      "en": ["produce", "provide", "surrender", "submit"],
+      "bn": ["ফসল", "আয়", "আত্মসমর্পণ করা"]
+    },
+    "antonyms": {
+      "en": ["resist", "withstand"],
+      "bn": ["প্রতিরোধ করা"]
+    }
+  },
+  {
+    "id": 980,
+    "word": {
+      "en": "Answer",
+      "bn": "উত্তর"
+    },
+    "parts_of_speech": ["noun", "verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A thing said, written, or done to deal with or as a reaction to a question, statement, or situation."
+      },
+      {
+        "lang": "bn",
+        "text": "একটি প্রশ্ন, বিবৃতি বা পরিস্থিতির প্রতিক্রিয়া হিসাবে বা মোকাবেলা করার জন্য বলা, লেখা বা করা একটি জিনিস।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "I don't know the answer to your question."
+      },
+      {
+        "lang": "bn",
+        "text": "আমি আপনার প্রশ্নের উত্তর জানি না।"
+      }
+    ],
+    "synonyms": {
+      "en": ["reply", "response", "solution"],
+      "bn": ["জবাব", "প্রতিক্রিয়া", "সমাধান"]
+    },
+    "antonyms": {
+      "en": ["question", "query"],
+      "bn": ["প্রশ্ন", "জিজ্ঞাসা"]
+    }
+  },
+  {
+    "id": 981,
+    "word": {
+      "en": "Departed",
+      "bn": "প্রস্থান করেছিল"
+    },
+    "parts_of_speech": ["verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Left, especially in order to start a journey."
+      },
+      {
+        "lang": "bn",
+        "text": "চলে গিয়েছিল, বিশেষ করে একটি যাত্রা শুরু করার জন্য।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The train departed on time."
+      },
+      {
+        "lang": "bn",
+        "text": "ট্রেনটি সময়মতো প্রস্থান করেছিল।"
+      }
+    ],
+    "synonyms": {
+      "en": ["left", "went away", "exited"],
+      "bn": ["চলে গিয়েছিল", "বিদায় নিয়েছিল"]
+    },
+    "antonyms": {
+      "en": ["arrived", "stayed"],
+      "bn": ["এসেছিল", "থেকে গিয়েছিল"]
+    }
+  },
+  {
+    "id": 982,
+    "word": {
+      "en": "Quarters",
+      "bn": "বাসস্থান"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "The rooms or lodgings occupied by a person or group of people, especially military personnel."
+      },
+      {
+        "lang": "bn",
+        "text": "একজন ব্যক্তি বা একদল লোকের দ্বারা দখল করা ঘর বা বাসস্থান, বিশেষ করে সামরিক কর্মীদের।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The soldiers returned to their quarters."
+      },
+      {
+        "lang": "bn",
+        "text": "সৈন্যরা তাদের বাসস্থানে ফিরে গেল।"
+      }
+    ],
+    "synonyms": {
+      "en": ["lodgings", "accommodation", "residence"],
+      "bn": ["আবাস", "থাকার জায়গা"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 983,
+    "word": {
+      "en": "Cavalry",
+      "bn": "অশ্বারোহী"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "(In the past) soldiers who fought on horseback."
+      },
+      {
+        "lang": "bn",
+        "text": "(অতীতে) ঘোড়ায় চড়ে যুদ্ধ করা সৈন্য।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The cavalry charged at the enemy."
+      },
+      {
+        "lang": "bn",
+        "text": "অশ্বারোহী বাহিনী শত্রুর উপর আক্রমণ করেছিল।"
+      }
+    ],
+    "synonyms": {
+      "en": ["horsemen", "cavaliers", "mounted troops"],
+      "bn": ["ঘোড়সওয়ার"]
+    },
+    "antonyms": {
+      "en": ["infantry"],
+      "bn": ["পদাতিক"]
+    }
+  },
+  {
+    "id": 984,
+    "word": {
+      "en": "Characteristic",
+      "bn": "বৈশিষ্ট্যপূর্ণ"
+    },
+    "parts_of_speech": ["adjective", "noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A feature or quality belonging typically to a person, place, or thing and serving to identify it."
+      },
+      {
+        "lang": "bn",
+        "text": "একটি বৈশিষ্ট্য বা গুণ যা সাধারণত একজন ব্যক্তি, স্থান বা জিনিসের অন্তর্গত এবং এটিকে সনাক্ত করতে সাহায্য করে।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The giraffe's most characteristic feature is its long neck."
+      },
+      {
+        "lang": "bn",
+        "text": "জিরাফের সবচেয়ে বৈশিষ্ট্যপূর্ণ বৈশিষ্ট্য হল তার লম্বা গলা।"
+      }
+    ],
+    "synonyms": {
+      "en": ["typical", "distinctive", "trait", "feature"],
+      "bn": ["স্বতন্ত্র", "সাধারণ", "গুণ", "লক্ষণ"]
+    },
+    "antonyms": {
+      "en": ["uncharacteristic", "atypical"],
+      "bn": ["অস্বাভাবিক"]
+    }
+  },
+  {
+    "id": 985,
+    "word": {
+      "en": "Seeking",
+      "bn": "খোঁজ করা"
+    },
+    "parts_of_speech": ["verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Attempting to find (something)."
+      },
+      {
+        "lang": "bn",
+        "text": "(কোনো কিছু) খুঁজে বের করার চেষ্টা করা।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He is seeking a new job."
+      },
+      {
+        "lang": "bn",
+        "text": "সে একটি নতুন চাকরির খোঁজ করছে।"
+      }
+    ],
+    "synonyms": {
+      "en": ["searching for", "looking for", "pursuing"],
+      "bn": ["অনুসন্ধান করা", "অনুধাবন করা"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 986,
+    "word": {
+      "en": "Rear",
+      "bn": "পিছন"
+    },
+    "parts_of_speech": ["noun", "adjective", "verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "The back part of something, especially a building or vehicle."
+      },
+      {
+        "lang": "bn",
+        "text": "কোনো কিছুর পিছনের অংশ, বিশেষ করে একটি ভবন বা গাড়ির।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The kitchen is at the rear of the house."
+      },
+      {
+        "lang": "bn",
+        "text": "রান্নাঘরটি বাড়ির পিছনে।"
+      }
+    ],
+    "synonyms": {
+      "en": ["back", "hind", "raise", "bring up"],
+      "bn": ["পশ্চাৎ", "লালন-পালন করা"]
+    },
+    "antonyms": {
+      "en": ["front"],
+      "bn": ["সামনে"]
+    }
+  },
+  {
+    "id": 987,
+    "word": {
+      "en": "Were",
+      "bn": "ছিল"
+    },
+    "parts_of_speech": ["verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Second-person singular past, plural past, and past subjunctive of be."
+      },
+      {
+        "lang": "bn",
+        "text": "'be' (হওয়া) ক্রিয়ার দ্বিতীয় পুরুষ একবচন অতীত, বহুবচন অতীত, এবং অতীত subjunctive রূপ।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "They were good friends."
+      },
+      {
+        "lang": "bn",
+        "text": "তারা ভালো বন্ধু ছিল।"
+      }
+    ],
+    "synonyms": {
+      "en": [],
+      "bn": []
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 988,
+    "word": {
+      "en": "Johnson",
+      "bn": "জনসন"
+    },
+    "parts_of_speech": ["proper noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A common surname of English origin."
+      },
+      {
+        "lang": "bn",
+        "text": "ইংরেজি বংশোদ্ভূত একটি সাধারণ পদবি।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "Boris Johnson was the Prime Minister of the UK."
+      },
+      {
+        "lang": "bn",
+        "text": "বরিস জনসন যুক্তরাজ্যের প্রধানমন্ত্রী ছিলেন।"
+      }
+    ],
+    "synonyms": {
+      "en": [],
+      "bn": []
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 989,
+    "word": {
+      "en": "Forehead",
+      "bn": "কপাল"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "The part of the face above the eyebrows."
+      },
+      {
+        "lang": "bn",
+        "text": "ভ্রূর উপরের মুখের অংশ।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He wiped the sweat from his forehead."
+      },
+      {
+        "lang": "bn",
+        "text": "সে তার কপাল থেকে ঘাম মুছল।"
+      }
+    ],
+    "synonyms": {
+      "en": ["brow"],
+      "bn": ["ললাট", "ভাগ্য"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 990,
+    "word": {
+      "en": "Ambition",
+      "bn": "উচ্চাকাঙ্ক্ষা"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A strong desire to do or to achieve something, typically requiring determination and hard work."
+      },
+      {
+        "lang": "bn",
+        "text": "কোনো কিছু করার বা অর্জন করার একটি শক্তিশালী ইচ্ছা, যা সাধারণত সংকল্প এবং কঠোর পরিশ্রমের প্রয়োজন হয়।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "Her ambition was to become a doctor."
+      },
+      {
+        "lang": "bn",
+        "text": "তার উচ্চাকাঙ্ক্ষা ছিল একজন ডাক্তার হওয়া।"
+      }
+    ],
+    "synonyms": {
+      "en": ["aspiration", "goal", "aim", "desire"],
+      "bn": ["আকাঙ্ক্ষা", "লক্ষ্য", "উদ্দেশ্য"]
+    },
+    "antonyms": {
+      "en": ["apathy", "indifference"],
+      "bn": ["উদাসীনতা"]
+    }
+  },
+  {
+    "id": 991,
+    "word": {
+      "en": "Profound",
+      "bn": "গভীর"
+    },
+    "parts_of_speech": ["adjective"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "(Of a state, quality, or emotion) very great or intense."
+      },
+      {
+        "lang": "bn",
+        "text": "(একটি অবস্থা, গুণ বা আবেগের) খুব বড় বা তীব্র।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He has a profound understanding of the subject."
+      },
+      {
+        "lang": "bn",
+        "text": "বিষয়টি সম্পর্কে তার গভীর জ্ঞান রয়েছে।"
+      }
+    ],
+    "synonyms": {
+      "en": ["deep", "intense", "extreme", "wise"],
+      "bn": ["গভীর", "তীব্র", "প্রগাঢ়", "জ্ঞানী"]
+    },
+    "antonyms": {
+      "en": ["superficial", "shallow"],
+      "bn": ["সারসংক্ষেপ", "অগভীর"]
+    }
+  },
+  {
+    "id": 992,
+    "word": {
+      "en": "Occur",
+      "bn": "ঘটা"
+    },
+    "parts_of_speech": ["verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Happen; take place."
+      },
+      {
+        "lang": "bn",
+        "text": "ঘটা; সংঘটিত হওয়া।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The accident occurred at 5 PM."
+      },
+      {
+        "lang": "bn",
+        "text": "দুর্ঘটনাটি বিকাল ৫টায় ঘটেছিল।"
+      }
+    ],
+    "synonyms": {
+      "en": ["happen", "take place", "arise"],
+      "bn": ["সংঘটিত হওয়া", "দেখা দেওয়া"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 993,
+    "word": {
+      "en": "Version",
+      "bn": "সংস্করণ"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A particular form of something differing in certain respects from an earlier form or other forms of the same type of thing."
+      },
+      {
+        "lang": "bn",
+        "text": "কোনো কিছুর একটি বিশেষ রূপ যা পূর্ববর্তী রূপ বা একই ধরণের জিনিসের অন্য রূপ থেকে কিছু ক্ষেত্রে ভিন্ন।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "This is the latest version of the software."
+      },
+      {
+        "lang": "bn",
+        "text": "এটি সফটওয়্যারের সর্বশেষ সংস্করণ।"
+      }
+    ],
+    "synonyms": {
+      "en": ["edition", "adaptation", "interpretation"],
+      "bn": ["রূপ", "ব্যাখ্যা"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 994,
+    "word": {
+      "en": "Crying",
+      "bn": "কান্না করা"
+    },
+    "parts_of_speech": ["verb", "noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Shedding tears, typically as an expression of distress, pain, or sorrow."
+      },
+      {
+        "lang": "bn",
+        "text": "চোখের জল ফেলা, সাধারণত কষ্ট, ব্যথা বা দুঃখের প্রকাশ হিসাবে।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The baby is crying."
+      },
+      {
+        "lang": "bn",
+        "text": "শিশুটা কাঁদছে।"
+      }
+    ],
+    "synonyms": {
+      "en": ["weeping", "sobbing", "wailing"],
+      "bn": ["ক্রন্দন করা", "কাঁদা"]
+    },
+    "antonyms": {
+      "en": ["laughing", "rejoicing"],
+      "bn": ["হাসা", "আনন্দ করা"]
+    }
+  },
+  {
+    "id": 995,
+    "word": {
+      "en": "Sank",
+      "bn": "ডুবে গিয়েছিল"
+    },
+    "parts_of_speech": ["verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Past tense of sink; went down below the surface of something, especially of a liquid; became submerged."
+      },
+      {
+        "lang": "bn",
+        "text": "'sink' বা ডোবা-এর অতীত রূপ; কোনো কিছুর পৃষ্ঠের নিচে, বিশেষ করে একটি তরলের নিচে চলে গিয়েছিল; ডুবে গিয়েছিল।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The ship sank in the storm."
+      },
+      {
+        "lang": "bn",
+        "text": "ঝড়ে জাহাজটি ডুবে গিয়েছিল।"
+      }
+    ],
+    "synonyms": {
+      "en": ["submerged", "foundered", "went down"],
+      "bn": ["নিমজ্জিত হয়েছিল", "তলিয়ে গিয়েছিল"]
+    },
+    "antonyms": {
+      "en": ["floated", "surfaced"],
+      "bn": ["ভেসেছিল", "উপরে উঠেছিল"]
+    }
+  },
+  {
+    "id": 996,
+    "word": {
+      "en": "Observation",
+      "bn": "পর্যবেক্ষণ"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "The action or process of observing something or someone carefully or in order to gain information."
+      },
+      {
+        "lang": "bn",
+        "text": "কোনো কিছু বা কাউকে সাবধানে বা তথ্য অর্জনের জন্য পর্যবেক্ষণ করার ক্রিয়া বা প্রক্রিয়া।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He is under observation at the hospital."
+      },
+      {
+        "lang": "bn",
+        "text": "সে হাসপাতালে পর্যবেক্ষণে আছে।"
+      }
+    ],
+    "synonyms": {
+      "en": ["monitoring", "scrutiny", "surveillance", "remark"],
+      "bn": ["নিরীক্ষণ", "তত্ত্বাবধান", "মন্তব্য"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 997,
+    "word": {
+      "en": "Sensible",
+      "bn": "বিচক্ষণ"
+    },
+    "parts_of_speech": ["adjective"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "(Of a statement or course of action) chosen in accordance with wisdom or prudence; likely to be of benefit."
+      },
+      {
+        "lang": "bn",
+        "text": "(একটি বিবৃতি বা কর্মপন্থার) জ্ঞান বা বিচক্ষণতা অনুসারে নির্বাচিত; সুবিধাজনক হওয়ার সম্ভাবনা।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "That was a very sensible decision."
+      },
+      {
+        "lang": "bn",
+        "text": "সেটি একটি খুব বিচক্ষণ সিদ্ধান্ত ছিল।"
+      }
+    ],
+    "synonyms": {
+      "en": ["practical", "realistic", "wise", "reasonable"],
+      "bn": ["ব্যবহারিক", "বাস্তববাদী", "জ্ঞানী", "যৌক্তিক"]
+    },
+    "antonyms": {
+      "en": ["foolish", "senseless", "impractical"],
+      "bn": ["নির্বোধ", "অবাস্তব"]
+    }
+  },
+  {
+    "id": 998,
+    "word": {
+      "en": "Comment",
+      "bn": "মন্তব্য"
+    },
+    "parts_of_speech": ["noun", "verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A verbal or written remark expressing an opinion or reaction."
+      },
+      {
+        "lang": "bn",
+        "text": "একটি মতামত বা প্রতিক্রিয়া প্রকাশকারী একটি মৌখিক বা লিখিত মন্তব্য।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "Do you have any comments on the proposal?"
+      },
+      {
+        "lang": "bn",
+        "text": "প্রস্তাবটির উপর আপনার কি কোনো মন্তব্য আছে?"
+      }
+    ],
+    "synonyms": {
+      "en": ["remark", "observation", "statement"],
+      "bn": ["উক্তি", "পর্যবেক্ষণ", "বিবৃতি"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 999,
+    "word": {
+      "en": "Senate",
+      "bn": "সিনেট"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "The smaller upper assembly in the US Congress, most US states, France, and other countries."
+      },
+      {
+        "lang": "bn",
+        "text": "মার্কিন কংগ্রেস, বেশিরভাগ মার্কিন রাজ্য, ফ্রান্স এবং অন্যান্য দেশের ছোট উচ্চ সভা।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The bill was passed by the Senate."
+      },
+      {
+        "lang": "bn",
+        "text": "বিলটি সিনেট দ্বারা পাস হয়েছিল।"
+      }
+    ],
+    "synonyms": {
+      "en": ["legislature", "council"],
+      "bn": ["আইনসভা", "পরিষদ"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 1000,
+    "word": {
+      "en": "Scientific",
+      "bn": "বৈজ্ঞানিক"
+    },
+    "parts_of_speech": ["adjective"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Based on or characterized by the methods and principles of science."
+      },
+      {
+        "lang": "bn",
+        "text": "বিজ্ঞানের পদ্ধতি এবং নীতির উপর ভিত্তি করে বা দ্বারা বৈশিষ্ট্যযুক্ত।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "This is a scientific discovery."
+      },
+      {
+        "lang": "bn",
+        "text": "এটি একটি বৈজ্ঞানিক আবিষ্কার।"
+      }
+    ],
+    "synonyms": {
+      "en": ["systematic", "methodical", "logical"],
+      "bn": ["পদ্ধতিগত", "যৌক্তিক"]
+    },
+    "antonyms": {
+      "en": ["unscientific"],
+      "bn": ["অবৈজ্ঞানিক"]
+    }
+  },
+  {
+    "id": 1001,
+    "word": {
+      "en": "Gates",
+      "bn": "গেট"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A hinged barrier used to close an opening in a wall, fence, or hedge."
+      },
+      {
+        "lang": "bn",
+        "text": "একটি দেয়াল, বেড়া বা ঝোপের একটি খোলা অংশ বন্ধ করতে ব্যবহৃত একটি কব্জাযুক্ত বাধা।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "Please close the gates."
+      },
+      {
+        "lang": "bn",
+        "text": "দয়া করে গেটগুলো বন্ধ করুন।"
+      }
+    ],
+    "synonyms": {
+      "en": ["doors", "entrances", "barriers"],
+      "bn": ["দরজা", "প্রবেশপথ", "বাধা"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 1002,
+    "word": {
+      "en": "Founded",
+      "bn": "প্রতিষ্ঠিত"
+    },
+    "parts_of_speech": ["verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Established (an institution or organization)."
+      },
+      {
+        "lang": "bn",
+        "text": "প্রতিষ্ঠা করা (একটি প্রতিষ্ঠান বা সংগঠন)।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The company was founded in 1990."
+      },
+      {
+        "lang": "bn",
+        "text": "কোম্পানিটি ১৯৯০ সালে প্রতিষ্ঠিত হয়েছিল।"
+      }
+    ],
+    "synonyms": {
+      "en": ["established", "created", "started"],
+      "bn": ["স্থাপন করা", "সৃষ্টি করা", "শুরু করা"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 1003,
+    "word": {
+      "en": "Obtaining",
+      "bn": "অর্জন করা"
+    },
+    "parts_of_speech": ["verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Getting, acquiring, or securing (something)."
+      },
+      {
+        "lang": "bn",
+        "text": "পাওয়া, অর্জন করা বা সুরক্ষিত করা (কিছু)।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He is responsible for obtaining the necessary permits."
+      },
+      {
+        "lang": "bn",
+        "text": "প্রয়োজনীয় অনুমতি অর্জনের জন্য তিনি দায়ী।"
+      }
+    ],
+    "synonyms": {
+      "en": ["getting", "acquiring", "securing"],
+      "bn": ["পাওয়া", "সুরক্ষিত করা"]
+    },
+    "antonyms": {
+      "en": ["losing"],
+      "bn": ["হারানো"]
+    }
+  },
+  {
+    "id": 1004,
+    "word": {
+      "en": "Burden",
+      "bn": "বোঝা"
+    },
+    "parts_of_speech": ["noun", "verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A load, typically a heavy one."
+      },
+      {
+        "lang": "bn",
+        "text": "একটি ভার, সাধারণত একটি ভারী।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He carried a heavy burden on his back."
+      },
+      {
+        "lang": "bn",
+        "text": "সে তার পিঠে একটি ভারী বোঝা বহন করছিল।"
+      }
+    ],
+    "synonyms": {
+      "en": ["load", "weight", "responsibility", "onus"],
+      "bn": ["ভার", "দায়িত্ব", "চাপ"]
+    },
+    "antonyms": {
+      "en": ["relief", "benefit"],
+      "bn": ["স্বস্তি", "সুবিধা"]
+    }
+  },
+  {
+    "id": 1005,
+    "word": {
+      "en": "Scenes",
+      "bn": "দৃশ্য"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "The place where an incident in real life or fiction occurs or occurred."
+      },
+      {
+        "lang": "bn",
+        "text": "যেখানে বাস্তব জীবন বা কল্পকাহিনীর একটি ঘটনা ঘটে বা ঘটেছিল।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The movie has some beautiful scenes."
+      },
+      {
+        "lang": "bn",
+        "text": "সিনেমাটিতে কিছু সুন্দর দৃশ্য আছে।"
+      }
+    ],
+    "synonyms": {
+      "en": ["views", "landscapes", "spectacles"],
+      "bn": ["চিত্র", "অবস্থা"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 1006,
+    "word": {
+      "en": "Question",
+      "bn": "প্রশ্ন"
+    },
+    "parts_of_speech": ["noun", "verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A sentence worded so as to elicit information."
+      },
+      {
+        "lang": "bn",
+        "text": "তথ্য বের করার জন্য শব্দবদ্ধ একটি বাক্য।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "Do you have any questions?"
+      },
+      {
+        "lang": "bn",
+        "text": "আপনার কি কোনো প্রশ্ন আছে?"
+      }
+    ],
+    "synonyms": {
+      "en": ["inquiry", "query", "doubt", "issue"],
+      "bn": ["জিজ্ঞাসা", "সন্দেহ", "বিষয়"]
+    },
+    "antonyms": {
+      "en": ["answer", "reply", "solution"],
+      "bn": ["উত্তর", "জবাব", "সমাধান"]
+    }
+  },
+  {
+    "id": 1007,
+    "word": {
+      "en": "District",
+      "bn": "জেলা"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "An area of a country or city, especially one regarded as a distinct unit because of its special characteristics."
+      },
+      {
+        "lang": "bn",
+        "text": "একটি দেশ বা শহরের একটি এলাকা, বিশেষ করে যা তার বিশেষ বৈশিষ্ট্যের কারণে একটি পৃথক ইউনিট হিসাবে বিবেচিত হয়।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The school is in a residential district."
+      },
+      {
+        "lang": "bn",
+        "text": "স্কুলটি একটি আবাসিক জেলায়।"
+      }
+    ],
+    "synonyms": {
+      "en": ["area", "region", "neighborhood", "zone"],
+      "bn": ["এলাকা", "অঞ্চল", "মহকুমা"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 1008,
+    "word": {
+      "en": "Hastily",
+      "bn": "তাড়াহুড়ো করে"
+    },
+    "parts_of_speech": ["adverb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "With excessive speed or urgency; hurriedly."
+      },
+      {
+        "lang": "bn",
+        "text": "অতিরিক্ত গতি বা তাগিদ সহ; দ্রুত।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He hastily packed his bags."
+      },
+      {
+        "lang": "bn",
+        "text": "সে তাড়াহুড়ো করে তার ব্যাগ গুছিয়েছিল।"
+      }
+    ],
+    "synonyms": {
+      "en": ["hurriedly", "quickly", "rapidly"],
+      "bn": ["দ্রুত", "শীঘ্র"]
+    },
+    "antonyms": {
+      "en": ["slowly", "carefully"],
+      "bn": ["ধীরে ধীরে", "সাবধানে"]
+    }
+  },
+  {
+    "id": 1009,
+    "word": {
+      "en": "Jane",
+      "bn": "জেন"
+    },
+    "parts_of_speech": ["proper noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A female given name."
+      },
+      {
+        "lang": "bn",
+        "text": "একটি মহিলা বাচক নাম।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "Jane Austen was a famous novelist."
+      },
+      {
+        "lang": "bn",
+        "text": "জেন অস্টেন একজন বিখ্যাত ঔপন্যাসিক ছিলেন।"
+      }
+    ],
+    "synonyms": {
+      "en": [],
+      "bn": []
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 1010,
+    "word": {
+      "en": "Developed",
+      "bn": "উন্নত"
+    },
+    "parts_of_speech": ["adjective", "verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Advanced or elaborated to a specified degree."
+      },
+      {
+        "lang": "bn",
+        "text": "একটি নির্দিষ্ট মাত্রায় উন্নত বা বিস্তৃত।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "This is a highly developed country."
+      },
+      {
+        "lang": "bn",
+        "text": "এটি একটি অত্যন্ত উন্নত দেশ।"
+      }
+    ],
+    "synonyms": {
+      "en": ["advanced", "mature", "evolved"],
+      "bn": ["উন্নত", "পরিপক্ব", "বিকশিত"]
+    },
+    "antonyms": {
+      "en": ["undeveloped", "primitive"],
+      "bn": ["অনুন্নত", "আদিম"]
+    }
+  },
+  {
+    "id": 1011,
+    "word": {
+      "en": "Bones",
+      "bn": "হাড়"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Any of the pieces of hard, whitish tissue making up the skeleton in humans and other vertebrates."
+      },
+      {
+        "lang": "bn",
+        "text": "মানুষ এবং অন্যান্য মেরুদণ্ডী প্রাণীদের কঙ্কাল গঠনকারী কঠিন, সাদা টিস্যুর যেকোনো টুকরা।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The dog was chewing on a bone."
+      },
+      {
+        "lang": "bn",
+        "text": "কুকুরটি একটি হাড় চিবোচ্ছিল।"
+      }
+    ],
+    "synonyms": {
+      "en": ["skeleton"],
+      "bn": ["অস্থি", "কঙ্কাল"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 1012,
+    "word": {
+      "en": "Sovereign",
+      "bn": "সার্বভৌম"
+    },
+    "parts_of_speech": ["noun", "adjective"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A supreme ruler, especially a monarch."
+      },
+      {
+        "lang": "bn",
+        "text": "একজন সর্বোচ্চ শাসক, বিশেষ করে একজন রাজা।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The country is a sovereign state."
+      },
+      {
+        "lang": "bn",
+        "text": "দেশটি একটি সার্বভৌম রাষ্ট্র।"
+      }
+    ],
+    "synonyms": {
+      "en": ["ruler", "monarch", "supreme", "independent"],
+      "bn": ["শাসক", "রাজা", "স্বাধীন"]
+    },
+    "antonyms": {
+      "en": ["subject"],
+      "bn": ["প্রজা"]
+    }
+  },
+  {
+    "id": 1013,
+    "word": {
+      "en": "Ocean",
+      "bn": "মহাসাগর"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A very large expanse of sea, in particular each of the main areas into which the sea is divided geographically."
+      },
+      {
+        "lang": "bn",
+        "text": "সমুদ্রের একটি খুব বড় বিস্তৃতি, বিশেষ করে প্রধান এলাকাগুলোর প্রতিটি যেখানে সমুদ্র ভৌগোলিকভাবে বিভক্ত।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The Pacific Ocean is the largest ocean in the world."
+      },
+      {
+        "lang": "bn",
+        "text": "প্রশান্ত মহাসাগর বিশ্বের বৃহত্তম মহাসাগর।"
+      }
+    ],
+    "synonyms": {
+      "en": ["sea", "the deep"],
+      "bn": ["সমুদ্র", "সাগর"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 1014,
+    "word": {
+      "en": "Communication",
+      "bn": "যোগাযোগ"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "The imparting or exchanging of information or news."
+      },
+      {
+        "lang": "bn",
+        "text": "তথ্য বা সংবাদ প্রদান বা বিনিময়।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "Good communication is essential in a relationship."
+      },
+      {
+        "lang": "bn",
+        "text": "একটি সম্পর্কে ভালো যোগাযোগ অপরিহার্য।"
+      }
+    ],
+    "synonyms": {
+      "en": ["transmission", "conveyance", "dialogue"],
+      "bn": ["আদানপ্রদান", "কথোপকথন"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 1015,
+    "word": {
+      "en": "World",
+      "bn": "বিশ্ব"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "The earth, together with all of its countries, peoples, and natural features."
+      },
+      {
+        "lang": "bn",
+        "text": "পৃথিবী, তার সমস্ত দেশ, জনগণ এবং প্রাকৃতিক বৈশিষ্ট্য সহ।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He wants to travel the world."
+      },
+      {
+        "lang": "bn",
+        "text": "সে বিশ্ব ভ্রমণ করতে চায়।"
+      }
+    ],
+    "synonyms": {
+      "en": ["earth", "globe", "planet", "humanity"],
+      "bn": ["পৃথিবী", "জগৎ", "মানবজাতি"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 1016,
+    "word": {
+      "en": "Rested",
+      "bn": "বিশ্রাম নিয়েছিল"
+    },
+    "parts_of_speech": ["verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Ceased work or movement in order to relax, refresh oneself, or recover strength."
+      },
+      {
+        "lang": "bn",
+        "text": "আরাম, সতেজ হওয়া বা শক্তি পুনরুদ্ধারের জন্য কাজ বা নড়াচড়া বন্ধ করেছিল।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He rested for an hour before continuing."
+      },
+      {
+        "lang": "bn",
+        "text": "সে চালিয়ে যাওয়ার আগে এক ঘন্টা বিশ্রাম নিয়েছিল।"
+      }
+    ],
+    "synonyms": {
+      "en": ["relaxed", "reposed", "lounged"],
+      "bn": ["বিশ্রাম করেছিল", "আরাম করেছিল"]
+    },
+    "antonyms": {
+      "en": ["worked", "toiled"],
+      "bn": ["কাজ করেছিল", "পরিশ্রম করেছিল"]
+    }
+  },
+  {
+    "id": 1017,
+    "word": {
+      "en": "Britain",
+      "bn": "ব্রিটেন"
+    },
+    "parts_of_speech": ["proper noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "An island in the North Atlantic, separated from the coast of Western Europe by the English Channel and the North Sea, and comprising the nations of England, Scotland, and Wales."
+      },
+      {
+        "lang": "bn",
+        "text": "উত্তর আটলান্টিকের একটি দ্বীপ, যা ইংলিশ চ্যানেল এবং উত্তর সাগর দ্বারা পশ্চিম ইউরোপের উপকূল থেকে পৃথক এবং ইংল্যান্ড, স্কটল্যান্ড এবং ওয়েলস নিয়ে গঠিত।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "Great Britain includes England, Scotland, and Wales."
+      },
+      {
+        "lang": "bn",
+        "text": "গ্রেট ব্রিটেনের মধ্যে ইংল্যান্ড, স্কটল্যান্ড এবং ওয়েলস অন্তর্ভুক্ত।"
+      }
+    ],
+    "synonyms": {
+      "en": ["United Kingdom", "UK"],
+      "bn": ["যুক্তরাজ্য"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 1018,
+    "word": {
+      "en": "Uniform",
+      "bn": "ইউনিফর্ম"
+    },
+    "parts_of_speech": ["noun", "adjective"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "The distinctive clothing worn by members of the same organization or body or by children attending certain schools."
+      },
+      {
+        "lang": "bn",
+        "text": "একই সংস্থা বা সংস্থার সদস্যদের বা নির্দিষ্ট স্কুলে পড়া শিশুদের দ্বারা পরিহিত স্বতন্ত্র পোশাক।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The students wear a school uniform."
+      },
+      {
+        "lang": "bn",
+        "text": "ছাত্রছাত্রীরা স্কুলের ইউনিফর্ম পরে।"
+      }
+    ],
+    "synonyms": {
+      "en": ["consistent", "constant", "standardized", "livery"],
+      "bn": ["অভিন্ন", "একই রকম", "পোশাক"]
+    },
+    "antonyms": {
+      "en": ["variable", "varied", "different"],
+      "bn": ["পরিবর্তনশীল", "ভিন্ন"]
+    }
+  },
+  {
+    "id": 1019,
+    "word": {
+      "en": "Gratitude",
+      "bn": "কৃতজ্ঞতা"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "The quality of being thankful; readiness to show appreciation for and to return kindness."
+      },
+      {
+        "lang": "bn",
+        "text": "কৃতজ্ঞ হওয়ার গুণ; দয়া দেখানোর জন্য এবং প্রতিদান দেওয়ার জন্য প্রশংসা দেখানোর প্রস্তুতি।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "She expressed her gratitude to her friends."
+      },
+      {
+        "lang": "bn",
+        "text": "সে তার বন্ধুদের প্রতি কৃতজ্ঞতা প্রকাশ করেছে।"
+      }
+    ],
+    "synonyms": {
+      "en": ["thanks", "thankfulness", "appreciation"],
+      "bn": ["ধন্যবাদ", "প্রশংসা"]
+    },
+    "antonyms": {
+      "en": ["ingratitude"],
+      "bn": ["অকৃতজ্ঞতা"]
+    }
+  },
+  {
+    "id": 1020,
+    "word": {
+      "en": "Council",
+      "bn": "পরিষদ"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "An advisory, deliberative, or legislative body of people formally constituted and meeting regularly."
+      },
+      {
+        "lang": "bn",
+        "text": "আনুষ্ঠানিকভাবে গঠিত এবং নিয়মিত বৈঠককারী মানুষের একটি উপদেষ্টা, আলোচনা বা আইন প্রণয়নকারী সংস্থা।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The city council will meet tomorrow."
+      },
+      {
+        "lang": "bn",
+        "text": "নগর পরিষদ আগামীকাল বৈঠক করবে।"
+      }
+    ],
+    "synonyms": {
+      "en": ["committee", "board", "assembly"],
+      "bn": ["সমিতি", "সভা", "কমিটি"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 1021,
+    "word": {
+      "en": "Ago",
+      "bn": "আগে"
+    },
+    "parts_of_speech": ["adverb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Before the present; earlier."
+      },
+      {
+        "lang": "bn",
+        "text": "বর্তমানের আগে; পূর্বে।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "I met him a long time ago."
+      },
+      {
+        "lang": "bn",
+        "text": "আমি তার সাথে অনেক দিন আগে দেখা করেছি।"
+      }
+    ],
+    "synonyms": {
+      "en": ["before", "previously", "in the past"],
+      "bn": ["পূর্বে", "অতীতে"]
+    },
+    "antonyms": {
+      "en": ["now", "in the future"],
+      "bn": ["এখন", "ভবিষ্যতে"]
+    }
+  },
+  {
+    "id": 1022,
+    "word": {
+      "en": "Imagined",
+      "bn": "কল্পনা করেছিল"
+    },
+    "parts_of_speech": ["verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Formed a mental image or concept of."
+      },
+      {
+        "lang": "bn",
+        "text": "একটি মানসিক চিত্র বা ধারণা তৈরি করেছিল।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "I imagined a world without war."
+      },
+      {
+        "lang": "bn",
+        "text": "আমি যুদ্ধবিহীন একটি বিশ্বের কল্পনা করেছিলাম।"
+      }
+    ],
+    "synonyms": {
+      "en": ["visualized", "envisaged", "pictured"],
+      "bn": ["ধারণা করেছিল", "চিত্রিত করেছিল"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 1023,
+    "word": {
+      "en": "Humanity",
+      "bn": "মানবতা"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "The human race; human beings collectively."
+      },
+      {
+        "lang": "bn",
+        "text": "মানব জাতি; মানুষ সম্মিলিতভাবে।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "We must treat all people with humanity."
+      },
+      {
+        "lang": "bn",
+        "text": "আমাদের সকল মানুষের সাথে মানবতার সাথে আচরণ করতে হবে।"
+      }
+    ],
+    "synonyms": {
+      "en": ["mankind", "people", "compassion"],
+      "bn": ["মানবজাতি", "মানুষ", "করুণা"]
+    },
+    "antonyms": {
+      "en": ["inhumanity"],
+      "bn": ["অমানবিকতা"]
+    }
+  },
+  {
+    "id": 1024,
+    "word": {
+      "en": "Mankind",
+      "bn": "মানবজাতি"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Human beings considered collectively; the human race."
+      },
+      {
+        "lang": "bn",
+        "text": "সম্মিলিতভাবে বিবেচিত মানুষ; মানব জাতি।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "This is a great step for mankind."
+      },
+      {
+        "lang": "bn",
+        "text": "এটি মানবজাতির জন্য একটি বড় পদক্ষেপ।"
+      }
+    ],
+    "synonyms": {
+      "en": ["humanity", "people", "humankind"],
+      "bn": ["মানবতা", "মানুষ"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 1025,
+    "word": {
+      "en": "Donate",
+      "bn": "দান করা"
+    },
+    "parts_of_speech": ["verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Give (money or goods) for a good cause, for example to a charity."
+      },
+      {
+        "lang": "bn",
+        "text": "একটি ভালো কাজের জন্য (টাকা বা জিনিসপত্র) দেওয়া, উদাহরণস্বরূপ একটি দাতব্য সংস্থাকে।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He decided to donate his old clothes."
+      },
+      {
+        "lang": "bn",
+        "text": "সে তার পুরানো কাপড় দান করার সিদ্ধান্ত নিয়েছে।"
+      }
+    ],
+    "synonyms": {
+      "en": ["give", "contribute", "present"],
+      "bn": ["দেওয়া", "অবদান রাখা"]
+    },
+    "antonyms": {
+      "en": ["receive"],
+      "bn": ["গ্রহণ করা"]
+    }
+  },
+  {
+    "id": 1026,
+    "word": {
+      "en": "Perceive",
+      "bn": "উপলব্ধি করা"
+    },
+    "parts_of_speech": ["verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Become aware or conscious of (something); come to realize or understand."
+      },
+      {
+        "lang": "bn",
+        "text": "কোনো কিছু সম্পর্কে সচেতন বা সজ্ঞান হওয়া; বুঝতে বা উপলব্ধি করতে আসা।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "I could perceive a change in his attitude."
+      },
+      {
+        "lang": "bn",
+        "text": "আমি তার মনোভাবের একটি পরিবর্তন উপলব্ধি করতে পারছিলাম।"
+      }
+    ],
+    "synonyms": {
+      "en": ["notice", "realize", "discern", "understand"],
+      "bn": ["লক্ষ করা", "বোঝা", "অনুভব করা"]
+    },
+    "antonyms": {
+      "en": ["miss", "overlook"],
+      "bn": ["এড়িয়ে যাওয়া"]
+    }
+  },
+  {
+    "id": 1027,
+    "word": {
+      "en": "Useless",
+      "bn": "অকেজো"
+    },
+    "parts_of_speech": ["adjective"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Not fulfilling or not expected to achieve the intended purpose or desired outcome."
+      },
+      {
+        "lang": "bn",
+        "text": "উদ্দিষ্ট উদ্দেশ্য বা কাঙ্ক্ষিত ফলাফল পূরণ না করা বা আশা না করা।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "This old computer is useless."
+      },
+      {
+        "lang": "bn",
+        "text": "এই পুরানো কম্পিউটারটি অকেজো।"
+      }
+    ],
+    "synonyms": {
+      "en": ["futile", "pointless", "worthless", "ineffective"],
+      "bn": ["ব্যর্থ", "নিরর্থক", "মূল্যহীন"]
+    },
+    "antonyms": {
+      "en": ["useful", "helpful", "valuable"],
+      "bn": ["দরকারী", "সহায়ক", "মূল্যবান"]
+    }
+  },
+  {
+    "id": 1028,
+    "word": {
+      "en": "Enthusiasm",
+      "bn": "উৎসাহ"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Intense and eager enjoyment, interest, or approval."
+      },
+      {
+        "lang": "bn",
+        "text": "তীব্র এবং আগ্রহী উপভোগ, আগ্রহ বা অনুমোদন।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "She has a great enthusiasm for her work."
+      },
+      {
+        "lang": "bn",
+        "text": "তার কাজের প্রতি তার দারুণ উৎসাহ রয়েছে।"
+      }
+    ],
+    "synonyms": {
+      "en": ["eagerness", "passion", "zeal"],
+      "bn": ["আগ্রহ", "উদ্দীপনা", "আবেগ"]
+    },
+    "antonyms": {
+      "en": ["apathy", "indifference"],
+      "bn": ["উদাসীনতা"]
+    }
+  },
+  {
+    "id": 1029,
+    "word": {
+      "en": "Exceedingly",
+      "bn": "অত্যন্ত"
+    },
+    "parts_of_speech": ["adverb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "To a very great degree; extremely."
+      },
+      {
+        "lang": "bn",
+        "text": "খুব বড় মাত্রায়; চরমভাবে।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He was exceedingly handsome."
+      },
+      {
+        "lang": "bn",
+        "text": "তিনি অত্যন্ত সুদর্শন ছিলেন।"
+      }
+    ],
+    "synonyms": {
+      "en": ["extremely", "very", "highly"],
+      "bn": ["খুব", "অত্যধিক"]
+    },
+    "antonyms": {
+      "en": ["slightly"],
+      "bn": ["সামান্য"]
+    }
+  },
+  {
+    "id": 1030,
+    "word": {
+      "en": "Fix",
+      "bn": "ঠিক করা"
+    },
+    "parts_of_speech": ["verb", "noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Fasten (something) securely in a particular place or position."
+      },
+      {
+        "lang": "bn",
+        "text": "একটি নির্দিষ্ট স্থানে বা অবস্থানে (কিছু) সুরক্ষিতভাবে বাঁধা।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "Can you fix my broken watch?"
+      },
+      {
+        "lang": "bn",
+        "text": "আপনি কি আমার ভাঙা ঘড়িটি ঠিক করতে পারেন?"
+      }
+    ],
+    "synonyms": {
+      "en": ["repair", "mend", "fasten", "secure"],
+      "bn": ["মেরামত করা", "বাঁধা", "স্থির করা"]
+    },
+    "antonyms": {
+      "en": ["break", "damage"],
+      "bn": ["ভাঙা", "ক্ষতি করা"]
+    }
+  },
+  {
+    "id": 1031,
+    "word": {
+      "en": "Elements",
+      "bn": "উপাদান"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A part or aspect of something abstract, especially one that is essential or characteristic."
+      },
+      {
+        "lang": "bn",
+        "text": "একটি বিমূর্ত কিছুর একটি অংশ বা দিক, বিশেষ করে যা অপরিহার্য বা বৈশিষ্ট্যপূর্ণ।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The story has all the elements of a classic thriller."
+      },
+      {
+        "lang": "bn",
+        "text": "গল্পটিতে একটি ক্লাসিক থ্রিলারের সমস্ত উপাদান রয়েছে।"
+      }
+    ],
+    "synonyms": {
+      "en": ["components", "parts", "factors", "ingredients"],
+      "bn": ["অংশ", "কারণ", "উপকরণ"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 1032,
+    "word": {
+      "en": "Venture",
+      "bn": "উদ্যোগ"
+    },
+    "parts_of_speech": ["noun", "verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A risky or daring journey or undertaking."
+      },
+      {
+        "lang": "bn",
+        "text": "একটি ঝুঁকিপূর্ণ বা দুঃসাহসিক যাত্রা বা উদ্যোগ।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He started a new business venture."
+      },
+      {
+        "lang": "bn",
+        "text": "তিনি একটি নতুন ব্যবসায়িক উদ্যোগ শুরু করেছেন।"
+      }
+    ],
+    "synonyms": {
+      "en": ["enterprise", "undertaking", "project", "gamble"],
+      "bn": ["প্রতিষ্ঠান", "প্রকল্প", "ঝুঁকি"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 1033,
+    "word": {
+      "en": "Christmas",
+      "bn": "বড়দিন"
+    },
+    "parts_of_speech": ["proper noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "The annual Christian festival celebrating Christ's birth, held on December 25 in the Western Church."
+      },
+      {
+        "lang": "bn",
+        "text": "খ্রিস্টের জন্ম উদযাপনকারী বার্ষিক খ্রিস্টান উৎসব, যা পশ্চিমা চার্চে ২৫শে ডিসেম্বর অনুষ্ঠিত হয়।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "Merry Christmas to you and your family."
+      },
+      {
+        "lang": "bn",
+        "text": "আপনাকে এবং আপনার পরিবারকে বড়দিনের শুভেচ্ছা।"
+      }
+    ],
+    "synonyms": {
+      "en": ["Xmas", "Yule"],
+      "bn": ["ক্রিসমাস"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 1034,
+    "word": {
+      "en": "Princes",
+      "bn": "রাজকুমার"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A son of a monarch."
+      },
+      {
+        "lang": "bn",
+        "text": "একজন শাসকের পুত্র।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The two princes attended the ceremony."
+      },
+      {
+        "lang": "bn",
+        "text": "দুই রাজকুমার অনুষ্ঠানে যোগ দিয়েছিলেন।"
+      }
+    ],
+    "synonyms": {
+      "en": ["royalty"],
+      "bn": ["রাজপুত্র"]
+    },
+    "antonyms": {
+      "en": ["princesses"],
+      "bn": ["রাজকুমারী"]
+    }
+  },
+  {
+    "id": 1035,
+    "word": {
+      "en": "Critical",
+      "bn": "সমালোচনামূলক"
+    },
+    "parts_of_speech": ["adjective"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Expressing adverse or disapproving comments or judgments."
+      },
+      {
+        "lang": "bn",
+        "text": "প্রতিকূল বা অসমর্থনমূলক মন্তব্য বা বিচার প্রকাশ করা।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He is very critical of her work."
+      },
+      {
+        "lang": "bn",
+        "text": "তিনি তার কাজের প্রতি খুব সমালোচনামূলক।"
+      }
+    ],
+    "synonyms": {
+      "en": ["crucial", "vital", "important", "judgmental"],
+      "bn": ["গুরুত্বপূর্ণ", "অপরিহার্য", "বিচারমূলক"]
+    },
+    "antonyms": {
+      "en": ["uncritical", "complimentary"],
+      "bn": ["অসমালোচনামূলক", "প্রশংসাসূচক"]
+    }
+  },
+  {
+    "id": 1036,
+    "word": {
+      "en": "Riding",
+      "bn": "চড়া"
+    },
+    "parts_of_speech": ["verb", "noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Sitting on and controlling the movement of (a horse, bicycle, or motorcycle)."
+      },
+      {
+        "lang": "bn",
+        "text": "(একটি ঘোড়া, বাইসাইকেল বা মোটরসাইকেলের) উপর বসা এবং তার গতি নিয়ন্ত্রণ করা।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He enjoys riding his bike."
+      },
+      {
+        "lang": "bn",
+        "text": "সে তার বাইক চড়তে উপভোগ করে।"
+      }
+    ],
+    "synonyms": {
+      "en": ["traveling", "journeying", "mounted"],
+      "bn": ["আরোহণ করা", "ভ্রমণ করা"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 1037,
+    "word": {
+      "en": "Nearest",
+      "bn": "নিকটতম"
+    },
+    "parts_of_speech": ["adjective", "adverb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "At the shortest distance away."
+      },
+      {
+        "lang": "bn",
+        "text": "সবচেয়ে কম দূরত্বে।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "Where is the nearest post office?"
+      },
+      {
+        "lang": "bn",
+        "text": "নিকটতম ডাকঘর কোথায়?"
+      }
+    ],
+    "synonyms": {
+      "en": ["closest"],
+      "bn": ["সবচেয়ে কাছে"]
+    },
+    "antonyms": {
+      "en": ["furthest", "farthest"],
+      "bn": ["সবচেয়ে দূরে"]
+    }
+  },
+  {
+    "id": 1038,
+    "word": {
+      "en": "Abandoned",
+      "bn": "পরিত্যক্ত"
+    },
+    "parts_of_speech": ["adjective", "verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Having been deserted or cast off."
+      },
+      {
+        "lang": "bn",
+        "text": "পরিত্যক্ত বা ফেলে দেওয়া হয়েছে এমন।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "They found an abandoned car."
+      },
+      {
+        "lang": "bn",
+        "text": "তারা একটি পরিত্যক্ত গাড়ি খুঁজে পেয়েছিল।"
+      }
+    ],
+    "synonyms": {
+      "en": ["deserted", "forsaken", "discarded"],
+      "bn": ["ত্যাগ করা", "ফেলে দেওয়া"]
+    },
+    "antonyms": {
+      "en": ["occupied", "inhabited", "cherished"],
+      "bn": ["দখলকৃত", "অধিষ্ঠিত", "লালিত"]
+    }
+  },
+  {
+    "id": 1039,
+    "word": {
+      "en": "Errors",
+      "bn": "ভুল"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A mistake."
+      },
+      {
+        "lang": "bn",
+        "text": "একটি ভুল।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "There are some errors in your report."
+      },
+      {
+        "lang": "bn",
+        "text": "আপনার প্রতিবেদনে কিছু ভুল আছে।"
+      }
+    ],
+    "synonyms": {
+      "en": ["mistakes", "flaws", "faults"],
+      "bn": ["ত্রুটি", "দোষ", "অশুদ্ধি"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 1040,
+    "word": {
+      "en": "Notwithstanding",
+      "bn": "সত্ত্বেও"
+    },
+    "parts_of_speech": ["preposition", "adverb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "In spite of."
+      },
+      {
+        "lang": "bn",
+        "text": "সত্ত্বেও।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "Notwithstanding the bad weather, the game went on."
+      },
+      {
+        "lang": "bn",
+        "text": "খারাপ আবহাওয়া সত্ত্বেও খেলাটি চলেছিল।"
+      }
+    ],
+    "synonyms": {
+      "en": ["despite", "in spite of", "nevertheless"],
+      "bn": ["তথাপি", "যাইহোক"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 1041,
+    "word": {
+      "en": "Hers",
+      "bn": "তার"
+    },
+    "parts_of_speech": ["pronoun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Used to refer to a thing or things belonging to or associated with a female person or animal previously mentioned."
+      },
+      {
+        "lang": "bn",
+        "text": "পূর্বে উল্লিখিত একজন মহিলা ব্যক্তি বা প্রাণীর অন্তর্গত বা সম্পর্কিত একটি জিনিস বা জিনিসপত্র বোঝাতে ব্যবহৃত হয়।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The book is hers."
+      },
+      {
+        "lang": "bn",
+        "text": "বইটি তার।"
+      }
+    ],
+    "synonyms": {
+      "en": [],
+      "bn": ["তাহার"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 1042,
+    "word": {
+      "en": "Shake",
+      "bn": "ঝাঁকানো"
+    },
+    "parts_of_speech": ["verb", "noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "(Of a structure or area of land) tremble or vibrate."
+      },
+      {
+        "lang": "bn",
+        "text": "(একটি কাঠামো বা জমির এলাকা) কাঁপা বা কম্পন করা।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "Shake the bottle before use."
+      },
+      {
+        "lang": "bn",
+        "text": "ব্যবহারের আগে বোতলটি ঝাঁকিয়ে নিন।"
+      }
+    ],
+    "synonyms": {
+      "en": ["tremble", "vibrate", "quiver"],
+      "bn": ["কাঁপা", "নড়ানো"]
+    },
+    "antonyms": {
+      "en": ["still"],
+      "bn": ["স্থির করা"]
+    }
+  },
+  {
+    "id": 1043,
+    "word": {
+      "en": "Cared",
+      "bn": "যত্ন নিয়েছিল"
+    },
+    "parts_of_speech": ["verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Felt concern or interest; attached importance to something."
+      },
+      {
+        "lang": "bn",
+        "text": "উদ্বেগ বা আগ্রহ অনুভব করেছিল; কোনো কিছুকে গুরুত্ব দিয়েছিল।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "She cared for him deeply."
+      },
+      {
+        "lang": "bn",
+        "text": "সে তার জন্য গভীরভাবে যত্ন নিত।"
+      }
+    ],
+    "synonyms": {
+      "en": ["looked after", "tended", "was concerned"],
+      "bn": ["দেখাশোনা করেছিল", "উদ্বিগ্ন ছিল"]
+    },
+    "antonyms": {
+      "en": ["neglected", "ignored"],
+      "bn": ["অবহেলা করেছিল", "উপেক্ষা করেছিল"]
+    }
+  },
+  {
+    "id": 1044,
+    "word": {
+      "en": "Staff",
+      "bn": "কর্মী"
+    },
+    "parts_of_speech": ["noun", "verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "All the people employed by a particular organization."
+      },
+      {
+        "lang": "bn",
+        "text": "একটি নির্দিষ্ট সংস্থা দ্বারা নিযুক্ত সমস্ত লোক।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The company has a staff of 50."
+      },
+      {
+        "lang": "bn",
+        "text": "কোম্পানির ৫০ জন কর্মী আছে।"
+      }
+    ],
+    "synonyms": {
+      "en": ["personnel", "employees", "workforce"],
+      "bn": ["কর্মচারী", "কর্মীদল"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 1045,
+    "word": {
+      "en": "Contributions",
+      "bn": "অবদান"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A gift or payment to a common fund or collection."
+      },
+      {
+        "lang": "bn",
+        "text": "একটি সাধারণ তহবিল বা সংগ্রহে একটি উপহার বা অর্থপ্রদান।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He made significant contributions to science."
+      },
+      {
+        "lang": "bn",
+        "text": "তিনি বিজ্ঞানে গুরুত্বপূর্ণ অবদান রেখেছেন।"
+      }
+    ],
+    "synonyms": {
+      "en": ["donations", "gifts", "offerings"],
+      "bn": ["দান", "সহায়তা"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+
+      13////
+
+1046....
+
+[
+  {
+    "id": 1047,
+    "word": {
+      "en": "Prospect",
+      "bn": "সম্ভাবনা"
+    },
+    "parts_of_speech": ["noun", "verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "The possibility or likelihood of some future event occurring."
+      },
+      {
+        "lang": "bn",
+        "text": "ভবিষ্যতে কোনো ঘটনা ঘটার সম্ভাবনা বা शक्यता।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "There is a good prospect of success."
+      },
+      {
+        "lang": "bn",
+        "text": "সফলতার একটি ভালো সম্ভাবনা আছে।"
+      }
+    ],
+    "synonyms": {
+      "en": ["likelihood", "chance", "possibility", "outlook"],
+      "bn": ["আশা", "প্রত্যাশা", "পূর্বাভাস"]
+    },
+    "antonyms": {
+      "en": ["impossibility"],
+      "bn": ["অসম্ভাবনা"]
+    }
+  },
+  {
+    "id": 1048,
+    "word": {
+      "en": "Instrument",
+      "bn": "যন্ত্র"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A tool or implement, especially one for delicate or scientific work."
+      },
+      {
+        "lang": "bn",
+        "text": "একটি সরঞ্জাম বা উপকরণ, বিশেষ করে সূক্ষ্ম বা বৈজ্ঞানিক কাজের জন্য।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The piano is a musical instrument."
+      },
+      {
+        "lang": "bn",
+        "text": "পিয়ানো একটি বাদ্যযন্ত্র।"
+      }
+    ],
+    "synonyms": {
+      "en": ["tool", "implement", "device", "apparatus"],
+      "bn": ["সরঞ্জাম", "উপকরণ", "হাতিয়ার"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 1049,
+    "word": {
+      "en": "Shadows",
+      "bn": "ছায়া"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A dark area or shape produced by a body coming between rays of light and a surface."
+      },
+      {
+        "lang": "bn",
+        "text": "আলোর রশ্মি এবং একটি পৃষ্ঠের মধ্যে একটি বস্তু আসার ফলে সৃষ্ট একটি অন্ধকার এলাকা বা আকৃতি।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The tree cast long shadows on the ground."
+      },
+      {
+        "lang": "bn",
+        "text": "গাছটি মাটিতে দীর্ঘ ছায়া ফেলেছিল।"
+      }
+    ],
+    "synonyms": {
+      "en": ["darkness", "gloom", "silhouettes"],
+      "bn": ["অন্ধকার", "প্রতিচ্ছায়া"]
+    },
+    "antonyms": {
+      "en": ["light", "brightness"],
+      "bn": ["আলো", "উজ্জ্বলতা"]
+    }
+  },
+  {
+    "id": 1050,
+    "word": {
+      "en": "Royalty",
+      "bn": "রাজপদ"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "People of royal blood or status."
+      },
+      {
+        "lang": "bn",
+        "text": "রাজকীয় রক্ত বা মর্যাদার মানুষ।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The author receives a royalty on each book sold."
+      },
+      {
+        "lang": "bn",
+        "text": "লেখক প্রতিটি বিক্রি হওয়া বইয়ের উপর রয়্যালটি পান।"
+      }
+    ],
+    "synonyms": {
+      "en": ["monarchy", "sovereigns", "ruling class"],
+      "bn": ["রাজপরিবার", "রাজবংশ"]
+    },
+    "antonyms": {
+      "en": ["commoners"],
+      "bn": ["সাধারণ মানুষ"]
+    }
+  },
+  {
+    "id": 1051,
+    "word": {
+      "en": "Territory",
+      "bn": "ভূখণ্ড"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "An area of land under the jurisdiction of a ruler or state."
+      },
+      {
+        "lang": "bn",
+        "text": "একজন শাসক বা রাষ্ট্রের এখতিয়ারের অধীনে একটি জমির এলাকা।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The army is defending its territory."
+      },
+      {
+        "lang": "bn",
+        "text": "সেনাবাহিনী তার ভূখণ্ড রক্ষা করছে।"
+      }
+    ],
+    "synonyms": {
+      "en": ["area", "region", "land", "domain"],
+      "bn": ["অঞ্চল", "এলাকা", "রাজ্য"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 1052,
+    "word": {
+      "en": "Continually",
+      "bn": "ক্রমাগত"
+    },
+    "parts_of_speech": ["adverb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Repeatedly; frequently."
+      },
+      {
+        "lang": "bn",
+        "text": "বারবার; ঘন ঘন।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He is continually late for work."
+      },
+      {
+        "lang": "bn",
+        "text": "সে ক্রমাগত কাজে দেরি করে আসে।"
+      }
+    ],
+    "synonyms": {
+      "en": ["constantly", "repeatedly", "continuously"],
+      "bn": ["অবিরত", "বারবার"]
+    },
+    "antonyms": {
+      "en": ["occasionally", "rarely"],
+      "bn": ["মাঝে মাঝে", "কদাচিৎ"]
+    }
+  },
+  {
+    "id": 1053,
+    "word": {
+      "en": "Contents",
+      "bn": "বিষয়বস্তু"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "The things that are held or included in something."
+      },
+      {
+        "lang": "bn",
+        "text": "যে জিনিসগুলি কোনো কিছুর মধ্যে ধারণ করা বা অন্তর্ভুক্ত করা হয়।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "Please check the contents of the box."
+      },
+      {
+        "lang": "bn",
+        "text": "অনুগ্রহ করে বাক্সের বিষয়বস্তু পরীক্ষা করুন।"
+      }
+    ],
+    "synonyms": {
+      "en": ["ingredients", "components", "elements"],
+      "bn": ["উপাদান", "অংশ"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 1054,
+    "word": {
+      "en": "Leaning",
+      "bn": "হেলান দেওয়া"
+    },
+    "parts_of_speech": ["verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Being in or moving into a sloping position."
+      },
+      {
+        "lang": "bn",
+        "text": "একটি ঢালু অবস্থানে থাকা বা যাওয়া।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The old tower is leaning to one side."
+      },
+      {
+        "lang": "bn",
+        "text": "পুরানো মিনারটি একপাশে হেলে পড়েছে।"
+      }
+    ],
+    "synonyms": {
+      "en": ["inclining", "tilting", "slanting"],
+      "bn": ["ঝুঁকে থাকা", "কাত হওয়া"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 1055,
+    "word": {
+      "en": "Slightest",
+      "bn": "সামান্যতম"
+    },
+    "parts_of_speech": ["adjective"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Superlative of slight; to the smallest degree."
+      },
+      {
+        "lang": "bn",
+        "text": "'সামান্য'-এর superlative রূপ; ক্ষুদ্রতম মাত্রায়।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "I don't have the slightest idea."
+      },
+      {
+        "lang": "bn",
+        "text": "আমার সামান্যতম ধারণাও নেই।"
+      }
+    ],
+    "synonyms": {
+      "en": ["least", "minimal", "faintest"],
+      "bn": ["ন্যূনতম", "ক্ষুদ্রতম"]
+    },
+    "antonyms": {
+      "en": ["greatest", "most"],
+      "bn": ["সর্বাধিক", "সবচেয়ে বেশি"]
+    }
+  },
+  {
+    "id": 1056,
+    "word": {
+      "en": "Odd",
+      "bn": "অদ্ভুত"
+    },
+    "parts_of_speech": ["adjective"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Different to what is usual or expected; strange."
+      },
+      {
+        "lang": "bn",
+        "text": "যা স্বাভাবিক বা প্রত্যাশিত তার থেকে ভিন্ন; অদ্ভুত।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He has some odd habits."
+      },
+      {
+        "lang": "bn",
+        "text": "তার কিছু অদ্ভুত অভ্যাস আছে।"
+      }
+    ],
+    "synonyms": {
+      "en": ["strange", "unusual", "peculiar", "weird"],
+      "bn": ["বিজোড়", "অস্বাভাবিক", "বিচিত্র"]
+    },
+    "antonyms": {
+      "en": ["normal", "usual", "ordinary", "even"],
+      "bn": ["স্বাভাবিক", "সাধারণ", "জোড়"]
+    }
+  },
+  {
+    "id": 1057,
+    "word": {
+      "en": "Cheerful",
+      "bn": "প্রফুল্ল"
+    },
+    "parts_of_speech": ["adjective"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Noticeably happy and optimistic."
+      },
+      {
+        "lang": "bn",
+        "text": "লক্ষ্যণীয়ভাবে সুখী এবং আশাবাদী।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "She has a cheerful personality."
+      },
+      {
+        "lang": "bn",
+        "text": "তার একটি প্রফুল্ল ব্যক্তিত্ব আছে।"
+      }
+    ],
+    "synonyms": {
+      "en": ["happy", "jolly", "merry", "bright"],
+      "bn": ["আনন্দিত", "খুশি", "হাসিখুশি"]
+    },
+    "antonyms": {
+      "en": ["sad", "gloomy", "miserable"],
+      "bn": ["দুঃখী", "বিষণ্ণ", "মনমরা"]
+    }
+  },
+  {
+    "id": 1058,
+    "word": {
+      "en": "Pipe",
+      "bn": "পাইপ"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A tube of metal, plastic, or other material used to convey water, gas, oil, or other fluid substances."
+      },
+      {
+        "lang": "bn",
+        "text": "ধাতু, প্লাস্টিক বা অন্য কোনো উপাদানের একটি নল যা জল, গ্যাস, তেল বা অন্য কোনো তরল পদার্থ পরিবহনের জন্য ব্যবহৃত হয়।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The water pipe is leaking."
+      },
+      {
+        "lang": "bn",
+        "text": "জলের পাইপটি ফুটো হয়ে গেছে।"
+      }
+    ],
+    "synonyms": {
+      "en": ["tube", "hose", "conduit"],
+      "bn": ["নল"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 1059,
+    "word": {
+      "en": "Begins",
+      "bn": "শুরু হয়"
+    },
+    "parts_of_speech": ["verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Starts; performs or undergoes the first part of (an action or activity)."
+      },
+      {
+        "lang": "bn",
+        "text": "শুরু করে; (একটি কাজ বা কার্যকলাপের) প্রথম অংশ সম্পাদন করে বা অতিক্রম করে।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The show begins at 7 PM."
+      },
+      {
+        "lang": "bn",
+        "text": "অনুষ্ঠানটি সন্ধ্যা ৭টায় শুরু হয়।"
+      }
+    ],
+    "synonyms": {
+      "en": ["starts", "commences", "initiates"],
+      "bn": ["আরম্ভ হয়", "সূচনা হয়"]
+    },
+    "antonyms": {
+      "en": ["ends", "finishes"],
+      "bn": ["শেষ হয়", "সমাপ্ত হয়"]
+    }
+  },
+  {
+    "id": 1060,
+    "word": {
+      "en": "Somehow",
+      "bn": "কোনোমতে"
+    },
+    "parts_of_speech": ["adverb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "In a way that is not known or specified."
+      },
+      {
+        "lang": "bn",
+        "text": "এমনভাবে যা জানা বা নির্দিষ্ট নয়।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "We'll get there somehow."
+      },
+      {
+        "lang": "bn",
+        "text": "আমরা কোনোমতে সেখানে পৌঁছে যাব।"
+      }
+    ],
+    "synonyms": {
+      "en": ["in some way", "by some means"],
+      "bn": ["কোনোভাবে", "যেকোনো উপায়ে"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 1061,
+    "word": {
+      "en": "Luck",
+      "bn": "ভাগ্য"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Success or failure apparently brought by chance rather than through one's own actions."
+      },
+      {
+        "lang": "bn",
+        "text": "সাফল্য বা ব্যর্থতা যা দৃশ্যত নিজের কর্মের মাধ্যমে না হয়ে দৈবক্রমে আসে।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "I wish you the best of luck."
+      },
+      {
+        "lang": "bn",
+        "text": "আমি আপনার সৌভাগ্য কামনা করি।"
+      }
+    ],
+    "synonyms": {
+      "en": ["fortune", "chance", "destiny"],
+      "bn": ["নিয়তি", "কপাল", "সৌভাগ্য"]
+    },
+    "antonyms": {
+      "en": ["misfortune"],
+      "bn": ["দুর্ভাগ্য"]
+    }
+  },
+  {
+    "id": 1062,
+    "word": {
+      "en": "Hurry",
+      "bn": "তাড়াহুড়ো করা"
+    },
+    "parts_of_speech": ["verb", "noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Move or act with great speed."
+      },
+      {
+        "lang": "bn",
+        "text": "খুব দ্রুত চলা বা কাজ করা।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "You'll have to hurry if you want to catch the train."
+      },
+      {
+        "lang": "bn",
+        "text": "ট্রেন ধরতে চাইলে আপনাকে তাড়াহুড়ো করতে হবে।"
+      }
+    ],
+    "synonyms": {
+      "en": ["rush", "hasten", "scramble"],
+      "bn": ["দ্রুত চলা", "তাড়াতাড়ি করা"]
+    },
+    "antonyms": {
+      "en": ["dawdle", "stroll"],
+      "bn": ["ধীরে চলা"]
+    }
+  },
+  {
+    "id": 1063,
+    "word": {
+      "en": "Sole",
+      "bn": "একমাত্র"
+    },
+    "parts_of_speech": ["adjective", "noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "One and only."
+      },
+      {
+        "lang": "bn",
+        "text": "এক এবং একমাত্র।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He is the sole heir to the fortune."
+      },
+      {
+        "lang": "bn",
+        "text": "তিনিই এই সম্পদের একমাত্র উত্তরাধিকারী।"
+      }
+    ],
+    "synonyms": {
+      "en": ["only", "single", "exclusive"],
+      "bn": ["কেবল", "একক"]
+    },
+    "antonyms": {
+      "en": ["shared", "multiple"],
+      "bn": ["অংশীদার", "একাধিক"]
+    }
+  },
+  {
+    "id": 1064,
+    "word": {
+      "en": "Cap",
+      "bn": "টুপি"
+    },
+    "parts_of_speech": ["noun", "verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A kind of soft, flat hat, typically with a peak."
+      },
+      {
+        "lang": "bn",
+        "text": "এক ধরণের নরম, সমতল টুপি, সাধারণত একটি চূড়া সহ।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He was wearing a baseball cap."
+      },
+      {
+        "lang": "bn",
+        "text": "সে একটি বেসবল টুপি পরেছিল।"
+      }
+    ],
+    "synonyms": {
+      "en": ["hat", "lid", "cover"],
+      "bn": ["ঢাকনা", "আচ্ছাদন"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 1065,
+    "word": {
+      "en": "Grateful",
+      "bn": "কৃতজ্ঞ"
+    },
+    "parts_of_speech": ["adjective"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Feeling or showing an appreciation of kindness; thankful."
+      },
+      {
+        "lang": "bn",
+        "text": "দয়ার প্রশংসা অনুভব করা বা দেখানো; কৃতজ্ঞ।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "I am grateful for your help."
+      },
+      {
+        "lang": "bn",
+        "text": "আমি আপনার সাহায্যের জন্য কৃতজ্ঞ।"
+      }
+    ],
+    "synonyms": {
+      "en": ["thankful", "appreciative"],
+      "bn": ["ধন্যবাদী"]
+    },
+    "antonyms": {
+      "en": ["ungrateful", "thankless"],
+      "bn": ["অকৃতজ্ঞ"]
+    }
+  },
+  {
+    "id": 1066,
+    "word": {
+      "en": "Capacity",
+      "bn": "ক্ষমতা"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "The maximum amount that something can contain."
+      },
+      {
+        "lang": "bn",
+        "text": "কোনো কিছু ধারণ করতে পারে এমন সর্বোচ্চ পরিমাণ।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The stadium has a seating capacity of 50,000."
+      },
+      {
+        "lang": "bn",
+        "text": "স্টেডিয়ামটির আসন ক্ষমতা ৫০,০০০।"
+      }
+    ],
+    "synonyms": {
+      "en": ["ability", "capability", "volume", "size"],
+      "bn": ["ধারণক্ষমতা", "সামর্থ্য", "যোগ্যতা"]
+    },
+    "antonyms": {
+      "en": ["incapacity", "inability"],
+      "bn": ["অক্ষমতা"]
+    }
+  },
+  {
+    "id": 1067,
+    "word": {
+      "en": "Else",
+      "bn": "অন্য"
+    },
+    "parts_of_speech": ["adverb", "adjective"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "In addition; besides."
+      },
+      {
+        "lang": "bn",
+        "text": "অতিরিক্ত; এছাড়াও।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "Is there anything else I can do?"
+      },
+      {
+        "lang": "bn",
+        "text": "আমি কি অন্য কিছু করতে পারি?"
+      }
+    ],
+    "synonyms": {
+      "en": ["otherwise", "in addition", "different"],
+      "bn": ["নতুবা", "ভিন্ন"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 1068,
+    "word": {
+      "en": "Daughters",
+      "bn": "কন্যা"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A girl or woman in relation to either or both of her parents."
+      },
+      {
+        "lang": "bn",
+        "text": "তার বাবা-মায়ের যেকোনো একজন বা উভয়ের সাথে সম্পর্কের ক্ষেত্রে একটি মেয়ে বা মহিলা।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He has two daughters and one son."
+      },
+      {
+        "lang": "bn",
+        "text": "তার দুটি কন্যা এবং একটি পুত্র আছে।"
+      }
+    ],
+    "synonyms": {
+      "en": ["female offspring"],
+      "bn": ["মেয়ে", "তনয়া"]
+    },
+    "antonyms": {
+      "en": ["sons"],
+      "bn": ["পুত্র"]
+    }
+  },
+  {
+    "id": 1069,
+    "word": {
+      "en": "Jean",
+      "bn": "জিন"
+    },
+    "parts_of_speech": ["proper noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A common given name, either male or female."
+      },
+      {
+        "lang": "bn",
+        "text": "একটি সাধারণ প্রদত্ত নাম, যা পুরুষ বা মহিলা উভয়ের হতে পারে।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "Her name is Jean."
+      },
+      {
+        "lang": "bn",
+        "text": "তার নাম জিন।"
+      }
+    ],
+    "synonyms": {
+      "en": [],
+      "bn": []
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 1070,
+    "word": {
+      "en": "Beast",
+      "bn": "পশু"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "An animal, especially a large or dangerous four-footed one."
+      },
+      {
+        "lang": "bn",
+        "text": "একটি প্রাণী, বিশেষ করে একটি বড় বা বিপজ্জনক চার পায়ের।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The lion is the king of beasts."
+      },
+      {
+        "lang": "bn",
+        "text": "সিংহ পশুদের রাজা।"
+      }
+    ],
+    "synonyms": {
+      "en": ["animal", "creature", "brute"],
+      "bn": ["জন্তু", "প্রাণী"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 1071,
+    "word": {
+      "en": "Edition",
+      "bn": "সংস্করণ"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A particular form or version of a published text."
+      },
+      {
+        "lang": "bn",
+        "text": "একটি প্রকাশিত পাঠ্যের একটি নির্দিষ্ট রূপ বা সংস্করণ।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "This is the first edition of the book."
+      },
+      {
+        "lang": "bn",
+        "text": "এটি বইটির প্রথম সংস্করণ।"
+      }
+    ],
+    "synonyms": {
+      "en": ["version", "issue", "print"],
+      "bn": ["প্রকাশনা", "মুদ্রণ"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 1072,
+    "word": {
+      "en": "Return",
+      "bn": "ফিরে আসা"
+    },
+    "parts_of_speech": ["verb", "noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Come or go back to a place or person."
+      },
+      {
+        "lang": "bn",
+        "text": "একটি স্থান বা ব্যক্তির কাছে ফিরে আসা বা যাওয়া।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "I will return tomorrow."
+      },
+      {
+        "lang": "bn",
+        "text": "আমি আগামীকাল ফিরে আসব।"
+      }
+    ],
+    "synonyms": {
+      "en": ["come back", "go back", "revert"],
+      "bn": ["প্রত্যাবর্তন করা", "ফেরা"]
+    },
+    "antonyms": {
+      "en": ["depart", "leave"],
+      "bn": ["প্রস্থান করা", "চলে যাওয়া"]
+    }
+  },
+  {
+    "id": 1073,
+    "word": {
+      "en": "Arrangement",
+      "bn": "ব্যবস্থা"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "The action, process, or result of arranging or being arranged."
+      },
+      {
+        "lang": "bn",
+        "text": "সাজানো বা সাজানো হওয়ার ক্রিয়া, প্রক্রিয়া বা ফলাফল।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "We have an arrangement to meet at 6 PM."
+      },
+      {
+        "lang": "bn",
+        "text": "আমাদের সন্ধ্যা ৬টায় দেখা করার ব্যবস্থা আছে।"
+      }
+    ],
+    "synonyms": {
+      "en": ["plan", "organization", "setup", "layout"],
+      "bn": ["পরিকল্পনা", "সংগঠন", "বিন্যাস"]
+    },
+    "antonyms": {
+      "en": ["disarrangement", "disorder"],
+      "bn": ["বিশৃঙ্খলা"]
+    }
+  },
+  {
+    "id": 1074,
+    "word": {
+      "en": "Astonished",
+      "bn": "বিস্মিত"
+    },
+    "parts_of_speech": ["adjective"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Greatly surprised or impressed; amazed."
+      },
+      {
+        "lang": "bn",
+        "text": "অত্যন্ত অবাক বা মুগ্ধ; বিস্মিত।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "I was astonished to see him there."
+      },
+      {
+        "lang": "bn",
+        "text": "আমি তাকে সেখানে দেখে বিস্মিত হয়েছিলাম।"
+      }
+    ],
+    "synonyms": {
+      "en": ["amazed", "surprised", "astounded"],
+      "bn": ["অবাক", "আশ্চর্য"]
+    },
+    "antonyms": {
+      "en": ["unimpressed", "unmoved"],
+      "bn": ["অप्रभावিত"]
+    }
+  },
+  {
+    "id": 1075,
+    "word": {
+      "en": "Prayers",
+      "bn": "প্রার্থনা"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A solemn request for help or expression of thanks addressed to God or an object of worship."
+      },
+      {
+        "lang": "bn",
+        "text": "ঈশ্বর বা উপাসনার কোনো বস্তুর উদ্দেশ্যে সাহায্যের জন্য একটি আন্তরিক অনুরোধ বা ধন্যবাদ জ্ঞাপন।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "They offered prayers for the victims."
+      },
+      {
+        "lang": "bn",
+        "text": "তারা ক্ষতিগ্রস্তদের জন্য প্রার্থনা করেছিল।"
+      }
+    ],
+    "synonyms": {
+      "en": ["supplications", "invocations"],
+      "bn": ["দোয়া", "উপাসনা"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 1076,
+    "word": {
+      "en": "Settle",
+      "bn": "নিষ্পত্তি করা"
+    },
+    "parts_of_speech": ["verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Resolve or reach an agreement about (an argument or problem)."
+      },
+      {
+        "lang": "bn",
+        "text": "(একটি তর্ক বা সমস্যা) সমাধান করা বা একটি চুক্তিতে পৌঁছানো।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "They agreed to settle the dispute."
+      },
+      {
+        "lang": "bn",
+        "text": "তারা বিবাদ নিষ্পত্তি করতে রাজি হয়েছিল।"
+      }
+    ],
+    "synonyms": {
+      "en": ["resolve", "decide", "establish", "colonize"],
+      "bn": ["সমাধান করা", "প্রতিষ্ঠা করা", "বসবাস করা"]
+    },
+    "antonyms": {
+      "en": ["dispute", "disturb"],
+      "bn": ["বিবাদ করা", "অস্থির করা"]
+    }
+  },
+  {
+    "id": 1077,
+    "word": {
+      "en": "Brow",
+      "bn": "ভ্রূ"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A person's forehead."
+      },
+      {
+        "lang": "bn",
+        "text": "একজন ব্যক্তির কপাল।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He wiped his brow with a handkerchief."
+      },
+      {
+        "lang": "bn",
+        "text": "সে একটি রুমাল দিয়ে তার কপাল মুছল।"
+      }
+    ],
+    "synonyms": {
+      "en": ["forehead", "eyebrow"],
+      "bn": ["কপাল", "ভ্রু"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 1078,
+    "word": {
+      "en": "Lofty",
+      "bn": "উচ্চ"
+    },
+    "parts_of_speech": ["adjective"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Of imposing height."
+      },
+      {
+        "lang": "bn",
+        "text": "উচ্চতায় চিত্তাকর্ষক।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He has lofty ideals."
+      },
+      {
+        "lang": "bn",
+        "text": "তার উচ্চ আদর্শ রয়েছে।"
+      }
+    ],
+    "synonyms": {
+      "en": ["tall", "high", "towering", "noble"],
+      "bn": ["লম্বা", "উঁচু", "মহৎ"]
+    },
+    "antonyms": {
+      "en": ["low", "short", "humble"],
+      "bn": ["নিচু", "ছোট", "নম্র"]
+    }
+  },
+  {
+    "id": 1079,
+    "word": {
+      "en": "Apt",
+      "bn": "উপযুক্ত"
+    },
+    "parts_of_speech": ["adjective"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Appropriate or suitable in the circumstances."
+      },
+      {
+        "lang": "bn",
+        "text": "পরিস্থিতিতে যথাযথ বা উপযুক্ত।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "That was a very apt description."
+      },
+      {
+        "lang": "bn",
+        "text": "সেটি একটি খুব উপযুক্ত বর্ণনা ছিল।"
+      }
+    ],
+    "synonyms": {
+      "en": ["suitable", "appropriate", "fitting", "likely"],
+      "bn": ["যথাযথ", "সম্ভাব্য"]
+    },
+    "antonyms": {
+      "en": ["inappropriate", "unsuitable"],
+      "bn": ["অনুপযুক্ত"]
+    }
+  },
+  {
+    "id": 1080,
+    "word": {
+      "en": "Province",
+      "bn": "প্রদেশ"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A principal administrative division of certain countries or empires."
+      },
+      {
+        "lang": "bn",
+        "text": "নির্দিষ্ট দেশ বা সাম্রাজ্যের একটি প্রধান প্রশাসনিক বিভাগ।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "Quebec is a province of Canada."
+      },
+      {
+        "lang": "bn",
+        "text": "ক্যুইবেক কানাডার একটি প্রদেশ।"
+      }
+    ],
+    "synonyms": {
+      "en": ["territory", "region", "state"],
+      "bn": ["ভূখণ্ড", "অঞ্চল", "রাজ্য"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 1081,
+    "word": {
+      "en": "Interview",
+      "bn": "সাক্ষাৎকার"
+    },
+    "parts_of_speech": ["noun", "verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "A meeting of people face to face, especially for consultation."
+      },
+      {
+        "lang": "bn",
+        "text": "মানুষের মুখোমুখি সাক্ষাৎ, বিশেষ করে পরামর্শের জন্য।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "I have a job interview tomorrow."
+      },
+      {
+        "lang": "bn",
+        "text": "আগামীকাল আমার একটি চাকরির সাক্ষাৎকার আছে।"
+      }
+    ],
+    "synonyms": {
+      "en": ["meeting", "consultation", "dialogue"],
+      "bn": ["বৈঠক", "আলোচনা", "কথোপকথন"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 1082,
+    "word": {
+      "en": "Suddenly",
+      "bn": "হঠাৎ"
+    },
+    "parts_of_speech": ["adverb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Quickly and unexpectedly."
+      },
+      {
+        "lang": "bn",
+        "text": "দ্রুত এবং অপ্রত্যাশিতভাবে।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "Suddenly, it started to rain."
+      },
+      {
+        "lang": "bn",
+        "text": "হঠাৎ বৃষ্টি শুরু হল।"
+      }
+    ],
+    "synonyms": {
+      "en": ["abruptly", "unexpectedly", "all of a sudden"],
+      "bn": ["আকস্মিকভাবে", "অপ্রত্যাশিতভাবে"]
+    },
+    "antonyms": {
+      "en": ["gradually", "slowly"],
+      "bn": ["ধীরে ধীরে"]
+    }
+  },
+  {
+    "id": 1083,
+    "word": {
+      "en": "Nights",
+      "bn": "রাত"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "The period of darkness in each twenty-four hours; the time from sunset to sunrise."
+      },
+      {
+        "lang": "bn",
+        "text": "প্রতি চব্বিশ ঘণ্টায় অন্ধকারের সময়কাল; সূর্যাস্ত থেকে সূর্যোদয় পর্যন্ত সময়।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "I work during the nights."
+      },
+      {
+        "lang": "bn",
+        "text": "আমি রাতে কাজ করি।"
+      }
+    ],
+    "synonyms": {
+      "en": ["evenings", "darkness"],
+      "bn": ["সন্ধ্যা", "অন্ধকার"]
+    },
+    "antonyms": {
+      "en": ["days"],
+      "bn": ["দিন"]
+    }
+  },
+  {
+    "id": 1084,
+    "word": {
+      "en": "Young",
+      "bn": "তরুণ"
+    },
+    "parts_of_speech": ["adjective"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Having lived or existed for only a short time."
+      },
+      {
+        "lang": "bn",
+        "text": "অল্প সময়ের জন্য বেঁচে থাকা বা বিদ্যমান থাকা।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He is a young and energetic leader."
+      },
+      {
+        "lang": "bn",
+        "text": "তিনি একজন তরুণ এবং উদ্যমী নেতা।"
+      }
+    ],
+    "synonyms": {
+      "en": ["youthful", "juvenile", "new"],
+      "bn": ["যুবক", "নবীন", "নতুন"]
+    },
+    "antonyms": {
+      "en": ["old", "elderly"],
+      "bn": ["বৃদ্ধ", "বয়স্ক"]
+    }
+  },
+  {
+    "id": 1085,
+    "word": {
+      "en": "Bless",
+      "bn": "আশীর্বাদ করা"
+    },
+    "parts_of_speech": ["verb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "Pronounce words in a religious rite, to confer or invoke divine favor upon; ask God to look favorably on."
+      },
+      {
+        "lang": "bn",
+        "text": "একটি ধর্মীয় আচারে শব্দ উচ্চারণ করা, ঐশ্বরিক অনুগ্রহ প্রদান বা আহ্বান করার জন্য; ঈশ্বরের কাছে অনুকূল দৃষ্টির জন্য প্রার্থনা করা।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "May God bless you."
+      },
+      {
+        "lang": "bn",
+        "text": "ঈশ্বর আপনার মঙ্গল করুন।"
+      }
+    ],
+    "synonyms": {
+      "en": ["consecrate", "sanctify", "praise"],
+      "bn": ["পবিত্র করা", "প্রশংসা করা"]
+    },
+    "antonyms": {
+      "en": ["curse", "condemn"],
+      "bn": ["অভিশাপ দেওয়া", "নিন্দা করা"]
+    }
+  },
+  {
+    "id": 1086,
+    "word": {
+      "en": "Seriously",
+      "bn": "গুরুতরভাবে"
+    },
+    "parts_of_speech": ["adverb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "In a solemn or considered manner."
+      },
+      {
+        "lang": "bn",
+        "text": "একটি গাম্ভীর্যপূর্ণ বা বিবেচ্য পদ্ধতিতে।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He was seriously injured in the accident."
+      },
+      {
+        "lang": "bn",
+        "text": "দুর্ঘটনায় তিনি গুরুতরভাবে আহত হয়েছিলেন।"
+      }
+    ],
+    "synonyms": {
+      "en": ["gravely", "severely", "earnestly"],
+      "bn": ["গুরুতরভাবে", "আন্তরিকভাবে"]
+    },
+    "antonyms": {
+      "en": ["jokingly", "lightly"],
+      "bn": ["ঠাট্টা করে", "হালকাভাবে"]
+    }
+  },
+  {
+    "id": 1087,
+    "word": {
+      "en": "Accordingly",
+      "bn": "তদনুসারে"
+    },
+    "parts_of_speech": ["adverb"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "In a way that is appropriate to the particular circumstances."
+      },
+      {
+        "lang": "bn",
+        "text": "এমনভাবে যা নির্দিষ্ট পরিস্থিতির জন্য উপযুক্ত।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "The rules were changed, and we acted accordingly."
+      },
+      {
+        "lang": "bn",
+        "text": "নিয়ম পরিবর্তন করা হয়েছিল, এবং আমরা তদনুসারে কাজ করেছি।"
+      }
+    ],
+    "synonyms": {
+      "en": ["consequently", "therefore", "correspondingly"],
+      "bn": ["ফলস্বরূপ", "অতএব", "সেই অনুযায়ী"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 1088,
+    "word": {
+      "en": "College",
+      "bn": "কলেজ"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "An educational institution or establishment, in particular one providing higher education or specialized professional or vocational training."
+      },
+      {
+        "lang": "bn",
+        "text": "একটি শিক্ষা প্রতিষ্ঠান, বিশেষ করে যা উচ্চ শিক্ষা বা বিশেষায়িত পেশাগত বা বৃত্তিমূলক প্রশিক্ষণ প্রদান করে।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "He is a student at the local college."
+      },
+      {
+        "lang": "bn",
+        "text": "তিনি স্থানীয় কলেজের একজন ছাত্র।"
+      }
+    ],
+    "synonyms": {
+      "en": ["university", "institute", "academy"],
+      "bn": ["মহাবিদ্যালয়", "ইনস্টিটিউট"]
+    },
+    "antonyms": {
+      "en": [],
+      "bn": []
+    }
+  },
+  {
+    "id": 1089,
+    "word": {
+      "en": "Actions",
+      "bn": "কর্ম"
+    },
+    "parts_of_speech": ["noun"],
+    "definitions": [
+      {
+        "lang": "en",
+        "text": "The fact or process of doing something, typically to achieve an aim."
+      },
+      {
+        "lang": "bn",
+        "text": "কোনো কিছু করার ঘটনা বা প্রক্রিয়া, সাধারণত একটি লক্ষ্য অর্জনের জন্য।"
+      }
+    ],
+    "examples": [
+      {
+        "lang": "en",
+        "text": "His actions speak louder than his words."
+      },
+      {
+        "lang": "bn",
+        "text": "তার কথার চেয়ে তার কর্ম জোরালো।"
+      }
+    ],
+    "synonyms": {
+      "en": ["deeds", "acts", "steps", "measures"],
+      "bn": ["কাজ", "পদক্ষেপ", "আচরণ"]
+    },
+    "antonyms": {
+      "en": ["inaction", "words"],
+      "bn": ["নিষ্ক্রিয়তা", "কথা"]
+    }
+  },
+
+14////
+
+
+
+      
+
+
 
 
 ]
